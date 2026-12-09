@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **146** 条。
+共汇总 **147** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -111,6 +111,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - G. Wilson 等，*Good enough practices in scientific computing*, PLOS Computational Biology 13(6): e1005510 (2017)：<https://doi.org/10.1371/journal.pcbi.1005510>（“Box 1. Summary of practices”）。
 - ROS 2 文档（Jazzy），*Recording and playing back data*：<https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Recording-And-Playing-Back-Data/Recording-And-Playing-Back-Data.html>（你的 ROS 2 发行版不同时请选择对应版本文档）。
 - P. Henderson 等，*Deep Reinforcement Learning that Matters*，arXiv:1709.06560：<https://arxiv.org/abs/1709.06560>。
+- GitHub Docs, *Referencing and citing content*：<https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content>。
 - J. Pineau 等，*Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program)*，arXiv:2003.12206：<https://arxiv.org/abs/2003.12206>。
 
 ## [第 11 章　数据分析与统计：别让“显著”替你思考](../chapters/ch11-data-analysis-statistics.md)
