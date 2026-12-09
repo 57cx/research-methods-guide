@@ -489,14 +489,14 @@
   },
   {
    "id": "zotero-style",
-   "repo": "windingwind/zotero-style",
+   "repo": "MuiseDestiny/zotero-style",
    "url": null,
-   "name": "Zotero Style（茉莉花风格）",
+   "name": "Zotero Style",
    "category": "文献管理与阅读",
    "stages": [
     "文献调研"
    ],
-   "purpose": "在文献列表里显示阅读进度、标签、期刊分区等，常与 Zotero 中文社区插件搭配。",
+   "purpose": "Zotero 插件：在文献列表里显示阅读进度、标签等，让大文献库更易浏览（仓库自述 Ethereal Style for Zotero）。",
    "difficulty": "入门",
    "robotics_level": "无",
    "robotics_note": ""
@@ -542,21 +542,6 @@
    "difficulty": "入门",
    "robotics_level": "中",
    "robotics_note": "读知网硕博论文做开题调研时可一键抓取元数据。"
-  },
-  {
-   "id": "zotero-updateifsstatus",
-   "repo": "redleafnew/zotero-updateifsstatus",
-   "url": null,
-   "name": "Zotero Update IF/分区",
-   "category": "文献管理与阅读",
-   "stages": [
-    "文献调研",
-    "投稿与审稿"
-   ],
-   "purpose": "自动更新期刊影响因子和中科院分区等字段，帮助投稿选刊。",
-   "difficulty": "入门",
-   "robotics_level": "无",
-   "robotics_note": ""
   },
   {
    "id": "chinese-gbt7714-csl",
@@ -896,20 +881,6 @@
     "文献调研"
    ],
    "purpose": "斯坦福的“维基百科式”长文生成系统：先检索再按大纲写作，附引用。",
-   "difficulty": "中等",
-   "robotics_level": "无",
-   "robotics_note": ""
-  },
-  {
-   "id": "open-deep-research",
-   "repo": "langchain-ai/open_deep_research",
-   "url": null,
-   "name": "Open Deep Research",
-   "category": "AI 研究助手与代理",
-   "stages": [
-    "文献调研"
-   ],
-   "purpose": "LangChain 的开源深度调研代理，可换模型与检索源。",
    "difficulty": "中等",
    "robotics_level": "无",
    "robotics_note": ""
@@ -1375,20 +1346,6 @@
    "robotics_note": ""
   },
   {
-   "id": "awesome-chatgpt-prompts-zh",
-   "repo": "PlexPt/awesome-chatgpt-prompts-zh",
-   "url": null,
-   "name": "awesome-chatgpt-prompts-zh",
-   "category": "提示词库与指南",
-   "stages": [
-    "通用与效率"
-   ],
-   "purpose": "中文提示词库。",
-   "difficulty": "入门",
-   "robotics_level": "无",
-   "robotics_note": ""
-  },
-  {
    "id": "langgpt",
    "repo": "EmbraceAGI/LangGPT",
    "url": null,
@@ -1445,20 +1402,6 @@
    "robotics_note": ""
   },
   {
-   "id": "prompt-eng-for-developers",
-   "repo": "datawhalechina/prompt-engineering-for-developers",
-   "url": null,
-   "name": "面向开发者的提示工程（Datawhale）",
-   "category": "提示词库与指南",
-   "stages": [
-    "通用与效率"
-   ],
-   "purpose": "吴恩达《ChatGPT Prompt Engineering for Developers》课程中文版笔记与代码。",
-   "difficulty": "入门",
-   "robotics_level": "无",
-   "robotics_note": ""
-  },
-  {
    "id": "llm-cookbook",
    "repo": "datawhalechina/llm-cookbook",
    "url": null,
@@ -1467,7 +1410,7 @@
    "stages": [
     "通用与效率"
    ],
-   "purpose": "面向开发者的大模型手册（吴恩达课程中文版合集）。",
+   "purpose": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版（仓库自述）。",
    "difficulty": "入门",
    "robotics_level": "无",
    "robotics_note": ""
@@ -1609,20 +1552,6 @@
     "实验设计与执行"
    ],
    "purpose": "开源终端编码智能体，可接多家模型。",
-   "difficulty": "中等",
-   "robotics_level": "无",
-   "robotics_note": ""
-  },
-  {
-   "id": "roo-code",
-   "repo": "RooCodeInc/Roo-Code",
-   "url": null,
-   "name": "Roo Code",
-   "category": "AI 编程助手",
-   "stages": [
-    "实验设计与执行"
-   ],
-   "purpose": "VS Code 编码智能体插件（Cline 分支）。",
    "difficulty": "中等",
    "robotics_level": "无",
    "robotics_note": ""
@@ -1939,7 +1868,7 @@
   },
   {
    "id": "reprozip",
-   "repo": "ReproZip/reprozip",
+   "repo": "VIDA-NYU/reprozip",
    "url": null,
    "name": "ReproZip",
    "category": "实验管理与复现",
@@ -2156,14 +2085,14 @@
    "stages": [
     "数据分析"
    ],
-   "purpose": "强化学习评测的可靠统计：IQM、性能剖面、bootstrap 置信区间（对应 arXiv:2108.13264）。",
+   "purpose": "强化学习评测的可靠统计：IQM、性能剖面、bootstrap 置信区间（对应 arXiv:2108.13264）。仓库已归档（只读），但仍是该方法的参考实现。",
    "difficulty": "中等",
    "robotics_level": "高",
    "robotics_note": "报告多随机种子训练结果时用它而不是只报均值。"
   },
   {
    "id": "scikit-posthocs",
-   "repo": "scikit-posthocs/scikit-posthocs",
+   "repo": "maximtrp/scikit-posthocs",
    "url": null,
    "name": "scikit-posthocs",
    "category": "数据分析与统计",
@@ -2817,14 +2746,14 @@
   },
   {
    "id": "bithesis",
-   "repo": "BIThesis/BIThesis",
+   "repo": "BITNP/BIThesis",
    "url": null,
    "name": "BIThesis（北京理工）",
    "category": "论文与学位论文模板",
    "stages": [
     "写作与绘图"
    ],
-   "purpose": "北京理工大学论文/开题/答辩幻灯片模板集合——除了论文还提供开题与答辩材料模板，可参考其结构。",
+   "purpose": "北京理工大学非官方 LaTeX 模板集合（本科/研究生毕业设计论文等），文档与教程完善，可作为“好模板怎么组织”的参考。",
    "difficulty": "中等",
    "robotics_level": "无",
    "robotics_note": ""
@@ -2895,7 +2824,7 @@
     "写作与绘图",
     "投稿与审稿"
    ],
-   "purpose": "IEEE 期刊/会议（ICRA/IROS/RA-L 等常用）的官方 LaTeX 类。具体以当年会议模板为准。",
+   "purpose": "IEEE 期刊/会议常用的 LaTeX 类（CTAN 包页面）；具体以当年会议/期刊官方模板为准。",
    "difficulty": "入门",
    "robotics_level": "高",
    "robotics_note": "机器人会议/期刊多采用 IEEE 模板。"
@@ -3040,7 +2969,7 @@
    "purpose": "Hugging Face 的机器人学习库：数据集格式、遥操作采集、ACT/Diffusion Policy 等策略训练与评测，含对 SO-100 等低成本臂的支持。",
    "difficulty": "中等",
    "robotics_level": "高",
-   "robotics_note": "可作为采集与训练模仿学习数据的规范格式参考；适配 PiPER 需自行评估工作量。"
+   "robotics_note": "README 称社区有 AgileX Piper 等的插件（2026-12-09 核对）；可作为示教数据格式与训练流程参考，具体支持程度需自行评估。"
   },
   {
    "id": "isaaclab",
@@ -3082,7 +3011,7 @@
    "purpose": "高质量机器人模型集合（含 Unitree GO2 等）。",
    "difficulty": "入门",
    "robotics_level": "高",
-   "robotics_note": "可直接取得 GO2 等模型做仿真起点（具体模型清单以仓库为准）。"
+   "robotics_note": "仓库 README 列有 unitree_go2、agilex_piper 与 realsense_d435i 模型（2026-12-09 核对），可直接作仿真起点。"
   },
   {
    "id": "genesis",
@@ -3191,7 +3120,7 @@
    "stages": [
     "实验设计与执行"
    ],
-   "purpose": "宇树官方 RL 示例（含 Go2 等），带仿真到实机部署流程。",
+   "purpose": "宇树官方 RL 示例，README 称支持 Go2/H1/H1_2/G1，流程为 Train→Play→Sim2Sim→Sim2Real。",
    "difficulty": "中等",
    "robotics_level": "高",
    "robotics_note": "直接面向 GO2 的训练与实机部署参考。"
