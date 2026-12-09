@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **181** 条。
+共汇总 **185** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -209,6 +209,10 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - S. Schmidgall 等，*Agent Laboratory: Using LLM Agents as Research Assistants*，arXiv:2501.04227：<https://arxiv.org/abs/2501.04227>（内容取自摘要）。
 - 《生成式人工智能服务管理暂行办法》，中国政府网：<https://www.gov.cn/zhengce/zhengceku/202307/content_6891752.htm>（第十一条）。
 - G. R. Smith 等，*Ten simple rules for using large language models in science, version 1.0*，PLOS Computational Biology 20(1): e1011767（2024），doi:[10.1371/journal.pcbi.1011767](https://doi.org/10.1371/journal.pcbi.1011767)。
+- A. T. Kalai, O. Nachum, S. S. Vempala, E. Zhang, *Why Language Models Hallucinate*，arXiv:2509.04664：<https://arxiv.org/abs/2509.04664>（内容取自摘要）。
+- R. Parasuraman, D. H. Manzey, Complacency and Bias in Human Use of Automation: An Attentional Integration, *Human Factors* 52(3): 381–410, 2010. DOI：<https://doi.org/10.1177/0018720810376055>（内容取自摘要）。
+- F. Dell'Acqua, E. McFowland III, E. Mollick 等，*Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality*，Harvard Business School 工作论文：<https://www.hbs.edu/faculty/Pages/item.aspx?num=64700>（内容取自页面摘要）。
+- H. Bastani, O. Bastani, A. Sungu, H. Ge 等，Generative AI without guardrails can harm learning: Evidence from high school mathematics, *PNAS* 122(26): e2422633122, 2025. DOI：<https://doi.org/10.1073/pnas.2422633122>；PMC：<https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/>（内容取自摘要；该文 2025 年 8 月发布过一则更正 <https://doi.org/10.1073/pnas.2518204122>，我未读到更正的具体内容，**待核实**更正是否影响上述数字）。
 
 ## [第 20 章　AI 辅助选题与头脑风暴：当“发散器”和“挑刺者”，别当“决策者”](../chapters/ch20-ai-for-topic-selection.md)
 
