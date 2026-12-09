@@ -27,6 +27,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 下载 Mermaid（固定版本，避免页面运行时依赖 unpkg）
         run: mkdir -p docs/assets && curl -fsSL -o docs/assets/mermaid.min.js https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js
+      - name: 生成示例图（第 12 章；matplotlib，合成数据）
+        run: pip install matplotlib && mkdir -p docs/assets/img && python examples/make_figures_demo.py docs/assets/img
       - name: 刷新工具数据（实时 GitHub API）
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
