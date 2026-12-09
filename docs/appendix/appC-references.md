@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **160** 条。
+共汇总 **162** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -147,6 +147,8 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 - B. Mensh, K. Kording, *Ten simple rules for structuring papers*, PLOS Computational Biology 13(9): e1005619 (2017)：<https://doi.org/10.1371/journal.pcbi.1005619>。
 - University of Manchester, *Academic Phrasebank*：<https://www.phrasebank.manchester.ac.uk/>。
+- S. Peyton Jones, *How to write a great research paper*：<https://simon.peytonjones.org/great-research-paper/>；微软研究院页面：<https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/>（页面提供幻灯片 PDF/PPT 与讲座视频）。本章对七条建议的转述依据讲座幻灯片。
+- G. D. Gopen, J. A. Swan, *The Science of Scientific Writing*, American Scientist 78 (1990)，原刊页面：<https://www.americanscientist.org/article/the-science-of-scientific-writing>（自动访问返回 503，未能直接打开）。本章引用的七条原则依据 USENIX 网站上的转载 PDF（注明经 American Scientist 许可转载）：<https://www.usenix.org/sites/default/files/gopen_and_swan_science_of_scientific_writing.pdf>。
 
 ## [第 14 章　如何讲好一篇论文：故事线与闭环](../chapters/ch14-storyline-and-closed-loop.md)
 
