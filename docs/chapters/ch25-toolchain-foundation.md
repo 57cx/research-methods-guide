@@ -118,7 +118,7 @@ flowchart TB
 | 环节 | 建议的最小组合 | 理由 |
 |---|---|---|
 | 文献管理 | Zotero（<https://www.zotero.org/>）+ Better BibTeX 插件（<https://retorque.re/zotero-better-bibtex/>） | 用 DOI/arXiv 号导入，元数据来自权威来源（第 21 章）；稳定的 citation key 方便 LaTeX 引用 |
-| 中文文献与国标格式 | Zotero 中文社区（<https://zotero-chinese.com/>）+ GB/T 7714 的 CSL 样式（<https://github.com/zotero-chinese/styles>） | 国内学位论文要求 GB/T 7714 的参考文献格式（具体以学校模板为准） |
+| 中文文献与国标格式 | Zotero 中文社区（<https://zotero-chinese.com/>）+ GB/T 7714 的 CSL 样式（<https://github.com/zotero-chinese/styles>） | 国内学位论文要求 GB/T 7714 的参考文献格式（具体以学校模板为准；GB/T 7714-2025 已于 2026-07-01 实施，样式是否已适配新版请抽查，见第 7 章 7.16 节） |
 | 论文写作 | Overleaf（<https://www.overleaf.com/>）或本地 LaTeX（VS Code + LaTeX Workshop） | 协作与版本历史；学位论文先看学校是否提供模板 |
 | 学位论文模板 | 学校/学院官方模板优先；社区模板可参考（如吉林大学相关的 JLUThesis2020：<https://github.com/maxuewei2/JLUThesis2020>） | **社区模板不是官方文件**，格式要求以学院当年通知为准；**我没有核对它是否符合你所在学院当年的要求，待核实** |
 | 绘图 | Matplotlib 脚本 + 统一样式（如 SciencePlots）；示意图用 draw.io / TikZ / Inkscape | **图由脚本生成**，路径与数据可追溯（第 12 章） |
