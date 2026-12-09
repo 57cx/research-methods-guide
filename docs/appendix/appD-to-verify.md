@@ -6,7 +6,7 @@ summary: 全书中我没能完全核实、或需要你自己再确认的内容�
 
 # 附录 D　待核实与已知局限清单
 
-共 **19** 处。
+共 **18** 处。
 
 > 这份清单由 `scripts/gen_appendix.py` 从各章中自动抽取含「待核实」的行。**这是诚实的底线**：没能验证的内容我不会当作事实写，而是在这里列出来，请你以官方来源为准。
 
@@ -36,10 +36,6 @@ summary: 全书中我没能完全核实、或需要你自己再确认的内容�
 ## [第 12 章　科研画图：一张图一个信息，别让图说谎](../chapters/ch12-scientific-figures.md)
 
 - 2. **用色盲友好的色板**：上面示例使用的是 Okabe–Ito 色板中的橙色（#E69F00）和蓝色（#0072B2）。这些十六进制值是该色板的广泛转写；原网页以图形展示色板，因此十六进制值我未能在网页文字中直接核对，**待核实**，请用你所在的绘图库自带的 Okabe–Ito 色板（如 matplotlib 之外的主题包，见工具情报）核对。
-
-## [第 13 章　论文写作：先有骨架，再长肉，最后修剪](../chapters/ch13-paper-writing.md)
-
-- G. Gopen, J. Swan, *The Science of Scientific Writing*, American Scientist 78 (1990)：<https://www.americanscientist.org/article/the-science-of-scientific-writing>（自动访问返回 503，**待核实**，请在浏览器打开）。
 
 ## [第 15 章　投稿与审稿回复：选刊、合规、读懂审稿意见、写好回复信](../chapters/ch15-submission-and-rebuttal.md)
 
