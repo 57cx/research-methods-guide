@@ -18,7 +18,7 @@ tags: [附录, 模板, 清单, 脚本]
 | 一个季度（12 周）的节奏模板 | [第 5 章 5.10](../chapters/ch05-mindset-and-rhythm.md) |
 | 失败案例复盘模板 | [第 5 章 5.12](../chapters/ch05-mindset-and-rhythm.md) |
 | 选题备忘录（与导师讨论） | [第 6 章](../chapters/ch06-choosing-and-narrowing-topics.md) |
-| 问题—假设—指标卡 | [第 8 章 8.12](../chapters/ch08-questions-hypotheses-metrics.md) |
+| 问题—假设—指标卡 | [第 8 章 8.15](../chapters/ch08-questions-hypotheses-metrics.md) |
 | 实验设计文档骨架 | [第 9 章 9.16](../chapters/ch09-experiment-design.md) |
 | 实验日志模板、复现性清单 | [第 10 章](../chapters/ch10-execution-logging-reproducibility.md) |
 | 分析计划模板 | [第 11 章 11.19](../chapters/ch11-data-analysis-statistics.md) |
