@@ -39,7 +39,7 @@
     "chapters": 27,
     "appendices": 6,
     "tools": 248,
-    "cjk_characters": 168478
+    "cjk_characters": 172407
   },
   "tools_retrieved_at": "2026-12-09 22:54 (Asia/Tokyo, UTC+9)",
   "articles": [
@@ -136,7 +136,7 @@
     {
       "title": "第 15 章　投稿与审稿回复：选刊、合规、读懂审稿意见、写好回复信",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch15-submission-and-rebuttal/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "怎么选投稿目标、避开掠夺性期刊、遵守一稿多投与匿名规则；收到审稿意见后怎么分类、怎么回应、怎么补实验；附点对点回复信模板与示例。",
       "tags": [
         "方法全流程",
@@ -165,7 +165,7 @@
     {
       "title": "第 17 章　答辩：开题、预答辩与学位论文答辩怎么讲、怎么答",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch17-defense/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "学位法对答辩的规定，答辩的底层逻辑，PPT 结构与时间分配，讲稿与排练，问答的四种回应方式，AI 使用质询的准备，以及从开题答辩到学位论文答辩的差异。",
       "tags": [
         "方法全流程",

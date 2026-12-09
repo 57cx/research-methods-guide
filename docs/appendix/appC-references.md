@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **191** 条。
+共汇总 **194** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -170,6 +170,9 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - M. J. Black, *Novelty in Science: A guide for reviewers*：<https://perceiving-systems.blog/en/post/novelty-in-science>。
 - W. S. Noble, *Ten simple rules for writing a response to reviewers*, PLOS Computational Biology 13(10): e1005730（2017），doi:[10.1371/journal.pcbi.1005730](https://doi.org/10.1371/journal.pcbi.1005730)。
 - W. Liang 等，*Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews*，arXiv:2403.07183：<https://arxiv.org/abs/2403.07183>（依据摘要）。
+- IEEE Author Center, *Posting Your Journal Article*（Post-Publication Policies）：<https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/post-publication-policies/>（取自 2026-12-10 页面内容）。
+- arXiv, *Withdraw / Retract a Submission*：<https://info.arxiv.org/help/withdraw.html>。
+- arXiv, *arXiv License Information*：<https://info.arxiv.org/help/license/index.html>。
 
 ## [第 16 章　开题报告：从“交材料”到“一次诚实的可行性论证”](../chapters/ch16-thesis-proposal.md)
 
