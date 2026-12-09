@@ -1,6 +1,6 @@
 ---
 title: 附录 A　术语表（中英对照）
-date: 2026-12-09
+date: 2026-12-10
 summary: 全书用到的科研方法、统计、机器人与 AI 相关术语的中英对照与一句话解释，便于阅读英文论文与写作。
 tags: [附录, 术语表]
 ---
@@ -34,6 +34,17 @@ tags: [附录, 术语表]
 | 学术不端 | research misconduct | 伪造、篡改、抄袭等行为（第 4 章） |
 | 开题报告 | thesis proposal | 学位论文研究计划的汇报与评审（第 16 章） |
 | 盲审 | blind review | 评阅人不知道作者身份的论文评审 |
+| 货物崇拜科学 | cargo cult science | Feynman 的说法：形式上像科研、却缺少“不骗自己”的诚实（第 1 章） |
+| 巴斯德象限 | Pasteur’s quadrant | Stokes 提出的视角：既追求理解、又考虑用途的研究（第 1 章） |
+| 研究品味 | research taste | 判断哪些问题值得做、哪些想法有前途的能力（第 2 章） |
+| 事后假设 | HARKing (hypothesizing after the results are known) | 看完结果再把假设写成“事先提出的”（第 4 章） |
+| 捷径学习 | shortcut learning | 模型依赖与任务无关的线索取得好成绩，换条件就失效（第 3 章） |
+| 冒名顶替感 | impostor phenomenon | 尽管有成绩，仍觉得自己不够格、迟早被“识破”（第 5 章） |
+| 计划谬误 | planning fallacy | 系统性地低估完成任务所需的时间（第 18 章） |
+| 数据说明书 | datasheet for datasets | 记录数据集动机、组成、采集过程、推荐用途等的文档（第 10 章） |
+| 数据冻结 | data freeze | 分析前把数据设为只读并保存校验值，修改只能生成新版本（第 10 章） |
+| 偏离记录 | protocol deviation log | 正式实验中偏离协议的情况及处理方式的记录（第 9 章） |
+| 撤稿 | retraction | 期刊撤回已发表论文；引用前应检查（第 21 章） |
 
 ## A.2 统计与实验
 
@@ -53,6 +64,13 @@ tags: [附录, 术语表]
 | 随机种子 | random seed | 固定伪随机数序列以便复现 |
 | 随机化 | randomization | 用随机方式分配条件/顺序，减少系统性偏差 |
 | 数据泄漏 | data leakage | 测试信息以某种方式进入了训练过程 |
+| 预实验 | pilot study | 正式实验前的小规模试运行，用来检验协议、估计方差（第 9 章） |
+| 区组 | blocking | 把已知的干扰因素分组，在组内比较条件（第 9 章） |
+| 盲法 | blinding | 让判定结果的人不知道试验属于哪个条件（第 9 章） |
+| 操纵检验 | manipulation check | 检查实验条件是否真的按设计施加了（第 9 章） |
+| 赢家诅咒 | winner’s curse | 小样本或噪声大时，“显著”的结果往往夸大了真实效应（第 9 章） |
+| 非劣效 | non-inferiority | 检验新方法是否没有比参照差到超过事先设定的界限（第 11 章） |
+| 敏感性分析 | sensitivity analysis | 改变分析中的处理方式（如剔除某些数据），看结论是否不变 |
 
 ## A.3 写作与投稿
 
@@ -65,6 +83,9 @@ tags: [附录, 术语表]
 | 匿名投稿 | double-blind submission | 作者与审稿人互相不知道对方身份 |
 | 局限性 | limitations | 工作的边界与未解决的问题（诚实陈述是加分项） |
 | 语言润色 | language editing | 只改表达，不改内容 |
+| 三线表 | three-line table | 只用顶线、栏目线、底线的学术表格格式（第 12 章） |
+| Type 3 字体 | Type 3 font | 用 PostScript 绘图指令定义的字体（可能是位图），部分投稿系统要求避免，以出版方指南为准（第 12 章） |
+| 误差分解图 | error breakdown figure | 按失败类型或误差来源分解结果的图（第 12 章） |
 
 ## A.4 机器人与感知
 
@@ -88,6 +109,9 @@ tags: [附录, 术语表]
 | 视觉—语言—动作模型 | VLA (vision-language-action) | 以图像和语言为输入、输出动作的模型 |
 | 急停 | emergency stop (e-stop) | 立即切断/停止运动的安全装置 |
 | 录制包 | bag / MCAP | 机器人话题数据的记录文件（第 10、26 章） |
+| 坐标系约定 | REP 103 | ROS 的单位与坐标系约定：机体 x 前、y 左、z 上（第 26 章） |
+| 光学坐标系 | optical frame | 带 `_optical` 后缀的相机坐标系：z 前、x 右、y 下（第 26 章） |
+| 离线评估 | offline evaluation | 在记录的数据上回放、比较感知算法，再上真机验证（第 10 章） |
 
 ## A.5 AI 与工具
 
@@ -103,3 +127,7 @@ tags: [附录, 术语表]
 | 本地部署 | local deployment | 在自己的机器上运行模型，数据不出本机 |
 | 依赖锁定 | dependency lock | 记录依赖的精确版本以便复现（第 25 章） |
 | 版本控制 | version control | 记录代码变化历史的系统，如 Git |
+| 依赖幻觉 | package hallucination | AI 推荐了实际不存在的软件包（第 22 章） |
+| 指令守卫 | command guard | 下发给机器人的指令先经过独立的限位检查（第 22 章） |
+| 回归测试 | regression test | 修好 bug 后保留的测试，防止同一错误再次出现（第 22 章） |
+| 引用—句子对齐 | citation–sentence alignment | 检查被引文献是否真的支持引用它的那句话（第 21 章） |

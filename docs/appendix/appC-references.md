@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **213** 条。
+共汇总 **214** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -136,6 +136,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - J. Pineau 等，*Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program)*，arXiv:2003.12206：<https://arxiv.org/abs/2003.12206>。
 - chrony 项目主页：<https://chrony-project.org/>（“chrony is a versatile implementation of the Network Time Protocol (NTP)”）。
 - PyTorch 文档，*Reproducibility*（2.15 版）：<https://docs.pytorch.org/docs/2.15/notes/randomness.html>。
+- T. Gebru 等，*Datasheets for Datasets*，arXiv:1803.09010：<https://arxiv.org/abs/1803.09010>（内容取自摘要）。
 
 ## [第 11 章　数据分析与统计：别让“显著”替你思考](../chapters/ch11-data-analysis-statistics.md)
 

@@ -1,6 +1,6 @@
 ---
 title: 附录 B　模板、清单与脚本索引
-date: 2026-12-09
+date: 2026-12-10
 summary: 全书所有可直接套用的模板、清单、提示词与可运行脚本的索引，按用途分组并指向所在章节。
 tags: [附录, 模板, 清单, 脚本]
 ---
@@ -14,19 +14,31 @@ tags: [附录, 模板, 清单, 脚本]
 | 用途 | 位置 |
 |---|---|
 | 好问题的 5 项检查清单 | [第 2 章 2.3](../chapters/ch02-good-problems-and-taste.md) |
+| 研究品味练习（Olah） | [第 2 章 2.12](../chapters/ch02-good-problems-and-taste.md) |
+| 一页“审稿式”评论 | [第 3 章 3.14](../chapters/ch03-critical-reading-and-thinking.md) |
 | AI 使用声明模板 | [第 4 章 4.12](../chapters/ch04-integrity-and-norms.md) |
 | 一个季度（12 周）的节奏模板 | [第 5 章 5.14](../chapters/ch05-mindset-and-rhythm.md) |
 | 失败案例复盘模板 | [第 5 章 5.17](../chapters/ch05-mindset-and-rhythm.md) |
 | 选题备忘录（与导师讨论） | [第 6 章](../chapters/ch06-choosing-and-narrowing-topics.md) |
 | 问题—假设—指标卡 | [第 8 章 8.15](../chapters/ch08-questions-hypotheses-metrics.md) |
-| 实验设计文档骨架 | [第 9 章 9.16](../chapters/ch09-experiment-design.md) |
+| 实验设计文档骨架 | [第 9 章 9.17](../chapters/ch09-experiment-design.md) |
+| 正式实验偏离记录表 | [第 9 章 9.14](../chapters/ch09-experiment-design.md) |
+| 分层记录清单（必录 / 常录 / 按需） | [第 10 章 10.6](../chapters/ch10-execution-logging-reproducibility.md) |
+| 数据说明书（datasheet） | [第 10 章 10.15](../chapters/ch10-execution-logging-reproducibility.md) |
 | 实验日志模板、复现性清单 | [第 10 章](../chapters/ch10-execution-logging-reproducibility.md) |
 | 分析计划模板 | [第 11 章 11.21](../chapters/ch11-data-analysis-statistics.md) |
+| 整套论文图规划表 | [第 12 章 12.6](../chapters/ch12-scientific-figures.md) |
+| 三线表与数字写法 | [第 12 章 12.12](../chapters/ch12-scientific-figures.md) |
 | 摘要与引言的故事骨架 | [第 14 章 14.11](../chapters/ch14-storyline-and-closed-loop.md) |
 | 回复信结构与模板 | [第 15 章 15.11](../chapters/ch15-submission-and-rebuttal.md) |
 | 开题报告完整骨架（抓取方向） | [第 16 章 16.4](../chapters/ch16-thesis-proposal.md) |
-| 导师汇报一页纸 | [第 18 章 18.6](../chapters/ch18-time-and-advisor.md) |
+| 导师汇报一页纸 | [第 18 章 18.7](../chapters/ch18-time-and-advisor.md) |
+| 延期的早期信号自查表 | [第 18 章 18.13](../chapters/ch18-time-and-advisor.md) |
+| 学位论文写作时间表 | [第 18 章 18.18](../chapters/ch18-time-and-advisor.md) |
+| 交接文档 HANDOVER.md 模板 | [第 25 章 25.16](../chapters/ch25-toolchain-foundation.md) |
+| 每天开机与收工两张清单 | [第 26 章 26.2](../chapters/ch26-hardware-workflow.md) |
 | 一页纸实验协议 | [第 26 章 26.10](../chapters/ch26-hardware-workflow.md) |
+| 故障排查表 | [第 26 章 26.11](../chapters/ch26-hardware-workflow.md) |
 | 26 周路线图与风险登记表 | [第 27 章](../chapters/ch27-roadmap.md) |
 
 ## B.2 提示词模板（第三部分）
@@ -56,3 +68,23 @@ tags: [附录, 模板, 清单, 脚本]
 | `new_project.py` | 科研项目脚手架（含测试） | 第 25 章 |
 | `handeye_synthetic.py` | 手眼标定合成数据实验 | 第 26 章 |
 | `rs_capture.py` | RealSense 采集（**未在真机上运行**） | 第 26 章 |
+| `kappa_demo.py` | 判定一致性：一致率与 Cohen’s kappa 的对比 | 第 8 章 |
+| `winners_curse_sim.py` | 模拟低功效实验如何夸大效应 | 第 9 章 |
+| `make_schedule.py` | 生成固定种子、随机化的试验顺序表 | 第 9、10、25 章 |
+| `sync_check_demo.py` | 多路传感器时间戳与同步检查 | 第 10 章 |
+| `verify_run.py` | 运行目录与数据的“体检” | 第 10、25 章 |
+| `drift_confound_sim.py` | 模拟时间漂移造成的混淆 | 第 11 章 |
+| `ci_overlap_demo.py` | 区间重叠 ≠ 差异不显著：Newcombe 区间与 Fisher 检验 | 第 11 章 |
+| `cluster_bootstrap_demo.py` | 同一物体多次试验不独立：按物体的聚类 bootstrap | 第 11 章 |
+| `noninferiority_demo.py` | 非劣效判断：差值区间与事先设定的界限 | 第 11 章 |
+| `stats_cheatsheet.py` | 附录 F 速查表中各方法的计算示例 | 附录 F |
+| `robot_figures_demo.py` | 机器人论文常用图：失败模式堆叠条、消融差异等 | 第 12 章 |
+| `paper_figure_style.py` | 按版面尺寸出图、嵌入字体（避免 Type 3） | 第 12 章 |
+| `check_retraction.py` | 用 Crossref 检查撤稿与更正 | 第 4、21 章 |
+| `tf_tests_demo.py` | 坐标变换的顺序与方向：性质测试 | 第 22、25、26 章 |
+| `command_guard_demo.py` | 机械臂指令守卫：NaN、单位、限位、单步变化量 | 第 22、25 章 |
+| `test_command_guard.py` | 指令守卫的回归测试（pytest） | 第 22 章 |
+| `check_terms.py` | 术语与缩写的一致性检查 | 第 23 章 |
+| `success_rate_errorbar_demo.py` | 标准差、标准误与 Wilson 区间三种误差线对比 | 第 23 章 |
+| `env_check.py` | 实验前的环境体检（只检查、不修改系统） | 第 25 章 |
+| `depth_quality.py` | 深度相机数据质量体检（附合成数据演示） | 第 26 章 |
