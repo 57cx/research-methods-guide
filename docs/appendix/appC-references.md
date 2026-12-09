@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **171** 条。
+共汇总 **181** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -214,6 +214,12 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 - 《规范研究生学位论文与实践成果中人工智能工具使用指南》（2026-05-14），电子科技大学研究生院托管 PDF：<https://gr.uestc.edu.cn/attached/papers/13/202605/%E8%A7%84%E8%8C%83%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E4%B8%8E%E5%AE%9E%E8%B7%B5%E6%88%90%E6%9E%9C%E4%B8%AD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97_181418513961.pdf>（第六条）。
 - C. Si, D. Yang, T. Hashimoto, *Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers*，arXiv:2409.04109：<https://arxiv.org/abs/2409.04109>（内容取自摘要）。
+- C. Si, T. Hashimoto, D. Yang, *The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas*，arXiv:2506.20803：<https://arxiv.org/abs/2506.20803>（内容取自摘要）。
+- A. R. Doshi, O. P. Hauser, Generative AI enhances individual creativity but reduces the collective diversity of novel content, *Science Advances* 10(28): eadn5290, 2024. DOI: <https://doi.org/10.1126/sciadv.adn5290>；PMC 全文：<https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/>（内容取自摘要）。
+- B. R. Anderson, J. H. Shah, M. Kreminski, *Homogenization Effects of Large Language Models on Human Creative Ideation*，arXiv:2402.01536：<https://arxiv.org/abs/2402.01536>（内容取自摘要）。
+- C. Lu, C. Lu, R. T. Lange, J. Foerster, J. Clune, D. Ha, *The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery*，arXiv:2408.06292：<https://arxiv.org/abs/2408.06292>（内容取自摘要）。
+- J. Beel, M.-Y. Kan, M. Baumgart, *Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?*，arXiv:2502.14297：<https://arxiv.org/abs/2502.14297>（内容取自摘要）。
+- G. Klein, Performing a Project Premortem, *Harvard Business Review*, 2007 年 9 月：<https://hbr.org/2007/09/performing-a-project-premortem>（内容取自页面摘要；正文需订阅）。
 
 ## [第 21 章　AI 辅助文献调研：加速阅读，但每一条引用都要亲自验真](../chapters/ch21-ai-for-literature.md)
 
@@ -237,6 +243,10 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - W. Liang 等，*GPT detectors are biased against non-native English writers*，Patterns，2023，DOI：<https://doi.org/10.1016/j.patter.2023.100779>；arXiv：<https://arxiv.org/abs/2304.02819>。
 - W. Liang 等，*Mapping the Increasing Use of LLMs in Scientific Papers*，arXiv:2404.01268：<https://arxiv.org/abs/2404.01268>（依据摘要）。
 - D. Kobak 等，*Delving into LLM-assisted writing in biomedical publications through excess vocabulary*，arXiv:2406.07016：<https://arxiv.org/abs/2406.07016>（依据摘要与 v5 正文中的词例）。
+- IEEE Author Center, *Submission and Peer Review Policies*，“Guidelines for Artificial Intelligence (AI)-Generated Content” 一节：<https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/>（取自 2026-12-10 页面内容；政策会更新）。
+- ICML 2023, *Clarification on Large Language Model Policy LLM*：<https://icml.cc/Conferences/2023/llm-policy>。
+- ACL 2023 Program Chairs, *ACL 2023 Policy on AI Writing Assistance*：<https://2023.aclweb.org/blog/ACL-2023-policy/>。
+- The Writing Center, University of Wisconsin–Madison, *Creating a Reverse Outline*：<https://writing.wisc.edu/handbook/processandstructure/reverseoutlines/>。
 
 ## [第 24 章　AI 辅助投稿、开题与答辩，以及全程的 AI 使用治理](../chapters/ch24-ai-for-submission-defense-governance.md)
 
