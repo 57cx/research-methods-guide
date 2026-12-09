@@ -25,7 +25,7 @@ tags: [附录, 模板, 清单, 脚本]
 | 摘要与引言的故事骨架 | [第 14 章 14.11](../chapters/ch14-storyline-and-closed-loop.md) |
 | 回复信结构与模板 | [第 15 章 15.11](../chapters/ch15-submission-and-rebuttal.md) |
 | 开题报告完整骨架（抓取方向） | [第 16 章 16.4](../chapters/ch16-thesis-proposal.md) |
-| 导师汇报一页纸 | [第 18 章 18.5](../chapters/ch18-time-and-advisor.md) |
+| 导师汇报一页纸 | [第 18 章 18.6](../chapters/ch18-time-and-advisor.md) |
 | 一页纸实验协议 | [第 26 章 26.7](../chapters/ch26-hardware-workflow.md) |
 | 26 周路线图与风险登记表 | [第 27 章](../chapters/ch27-roadmap.md) |
 
