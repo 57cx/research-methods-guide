@@ -50,3 +50,9 @@ extra_javascript:
   - assets/mermaid.min.js
 nav:
   - 首页: index.md
+  - 案例研究：把论文讲成闭环:
+      - 导读: case-study/index.md
+      - 诊断报告: case-study/diagnosis.md
+      - 新故事线与大纲: case-study/outline.md
+      - 改前/改后对照: case-study/comparison.md
+      - 补实验清单: case-study/experiments-todo.md
