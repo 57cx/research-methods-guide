@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **147** 条。
+共汇总 **160** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -66,6 +66,8 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - B. Mensh, K. Kording, *Ten simple rules for structuring papers*, PLOS Computational Biology 13(9): e1005619 (2017)：<https://doi.org/10.1371/journal.pcbi.1005619>。
 - M. J. Black, *Novelty in Science: A guide for reviewers*（2022-01-30）：<https://perceiving-systems.blog/en/post/novelty-in-science>。
 - A. Karpathy, *A Survival Guide to a PhD*：<https://karpathy.github.io/2016/09/07/phd/>。
+- U. Alon, *How To Choose a Good Scientific Problem*, Molecular Cell 35(6): 726–728 (2009)：<https://doi.org/10.1016/j.molcel.2009.09.013>（ScienceDirect 开放存档：<https://www.sciencedirect.com/science/article/pii/S1097276509006418>；本章引用的“可行性/兴趣两轴”“Pareto 前沿”“三个月规则”“内心的声音”取自该文）。
+- M. A. Schwartz, *The importance of stupidity in scientific research*, Journal of Cell Science 121(11): 1771 (2008)：<https://doi.org/10.1242/jcs.033340>。
 - 西安科技大学研究生院，《关于做好 2025 年研究生学位论文开题工作的通知》：<https://yjs.xust.edu.cn/info/1203/7613.htm>（“选题原则”部分，作为一所高校的规定示例）。
 
 ## [第 7 章　文献调研：从“读很多”到“读对、读透、读成地图”](../chapters/ch07-literature-review.md)
@@ -84,6 +86,9 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - M. J. Page 等，*The PRISMA 2020 statement: an updated guideline for reporting systematic reviews*, BMJ 372:n71 (2021)：<https://doi.org/10.1136/bmj.n71>；官网：<https://www.prisma-statement.org/prisma-2020>。
 - C. Wohlin, *Guidelines for snowballing in systematic literature studies and a replication in software engineering*, EASE 2014：<https://doi.org/10.1145/2601248.2601268>（出版商网站对自动访问返回 403，我通过 Crossref 核对了题名、年份与作者）。
 - 北京航空航天大学自动化科学与电气工程学院，《研究生学位论文文献综述及开题报告实施细则》（北航自动化研字〔2025〕4 号）：<https://dept3.buaa.edu.cn/__local/2/70/8B/B63CA9E8B83EF6569F27F9CA277_E559CAB5_11A5D3.pdf>。
+- M. Pautasso, *Ten Simple Rules for Writing a Literature Review*, PLOS Computational Biology 9(7): e1003149 (2013)：<https://doi.org/10.1371/journal.pcbi.1003149>。
+- B. Calli 等，*Benchmarking in Manipulation Research: The YCB Object and Model Set and Benchmarking Protocols*，arXiv:1502.03143：<https://arxiv.org/abs/1502.03143>（期刊版：IEEE Robotics & Automation Magazine 22(3): 36–52, 2015，<https://doi.org/10.1109/MRA.2015.2448951>）。
+- H.-S. Fang, C. Wang, M. Gou, C. Lu, *GraspNet-1Billion: A Large-Scale Benchmark for General Object Grasping*, CVPR 2020：<https://openaccess.thecvf.com/content_CVPR_2020/html/Fang_GraspNet-1Billion_A_Large-Scale_Benchmark_for_General_Object_Grasping_CVPR_2020_paper.html>（DOI：<https://doi.org/10.1109/CVPR42600.2020.01146>）。
 - Zotero 文档：<https://www.zotero.org/support/>。
 - Retraction Watch：<https://retractionwatch.com/>；撤稿数据库：<https://retractiondatabase.org/>。
 - PubPeer：<https://pubpeer.com/>。
@@ -93,6 +98,10 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - V. R. Basili, G. Caldiera, H. D. Rombach, *The Goal Question Metric Approach*：<https://www.cs.umd.edu/~mvz/handouts/gqm.pdf>（讲义 PDF；引言中“measurement must be defined in a top-down fashion”，以及概念层/操作层/量化层三层结构）。
 - H. Kress-Gazit 等，*Robot Learning as an Empirical Science: Best Practices for Policy Evaluation*，arXiv:2409.09491：<https://arxiv.org/abs/2409.09491>（摘要原文所述的问题与建议）。
 - L. D. Brown, T. T. Cai, A. DasGupta, *Interval Estimation for a Binomial Proportion*, Statistical Science 16(2): 101–133 (2001)：<https://doi.org/10.1214/ss/1009213286>。
+- T. C. Chamberlin, *The Method of Multiple Working Hypotheses*, Science ns-15(366): 92–96 (1890)：<https://doi.org/10.1126/science.ns-15.366.92>（我通过 Crossref 核对了题录；未读到原文全文，本章对其思想的概括依据下面 Fudge 的评论与 Platt 的原文转述）。
+- J. R. Platt, *Strong Inference*, Science 146(3642): 347–353 (1964)：<https://doi.org/10.1126/science.146.3642.347>（出版商页面需订阅；四个步骤的原文措辞我通过多处逐字转引核对，包括下面 Fudge 的评论）。
+- D. S. Fudge, *Fifty years of J. R. Platt's strong inference*, Journal of Experimental Biology 217(8): 1202（2014）：<https://journals.biologists.com/jeb/article/217/8/1202/13095/Fifty-years-of-J-R-Platt-s-strong-inference>。
+- J. P. Simmons, L. D. Nelson, U. Simonsohn, *False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant*, Psychological Science 22(11): 1359–1366 (2011)：<https://doi.org/10.1177/0956797611417632>（本章转述依据该文摘要）。
 - B. A. Nosek 等，*The preregistration revolution*, PNAS 115(11): 2600–2606 (2018)：<https://doi.org/10.1073/pnas.1708274114>（出版商网站对自动访问返回 403；我通过 Crossref 核对了题名、年份与作者）。
 - Center for Open Science, *Preregistration*：<https://www.cos.io/initiatives/prereg>。
 
@@ -104,6 +113,8 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - X. Bouthillier 等，*Accounting for Variance in Machine Learning Benchmarks*，arXiv:2103.03098：<https://arxiv.org/abs/2103.03098>。
 - S. Kapoor, A. Narayanan, *Leakage and the Reproducibility Crisis in ML-based Science*，arXiv:2207.07048：<https://arxiv.org/abs/2207.07048>。
 - W. Zhao, J. P. Queralta, T. Westerlund, *Sim-to-Real Transfer in Deep Reinforcement Learning for Robotics: a Survey*，arXiv:2009.13303：<https://arxiv.org/abs/2009.13303>。
+- K. S. Button 等，*Power failure: why small sample size undermines the reliability of neuroscience*，Nature Reviews Neuroscience 14: 365–376（2013），doi:[10.1038/nrn3475](https://doi.org/10.1038/nrn3475)。本章引用的是其 Key Points 与摘要中的表述。
+- J. P. A. Ioannidis, *Why Most Published Research Findings Are False*，PLOS Medicine 2(8): e124（2005），doi:[10.1371/journal.pmed.0020124](https://doi.org/10.1371/journal.pmed.0020124)（开放获取）。
 
 ## [第 10 章　执行、记录与可复现：让半年后的你（和别人）能重做这个实验](../chapters/ch10-execution-logging-reproducibility.md)
 
@@ -121,6 +132,8 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - R. Agarwal 等，*Deep Reinforcement Learning at the Edge of the Statistical Precipice*，arXiv:2108.13264：<https://arxiv.org/abs/2108.13264>。
 - J. Demšar, *Statistical Comparisons of Classifiers over Multiple Data Sets*, JMLR 7: 1–30 (2006)：<https://www.jmlr.org/papers/v7/demsar06a.html>。
 - H. Kress-Gazit 等，*Robot Learning as an Empirical Science*，arXiv:2409.09491：<https://arxiv.org/abs/2409.09491>。
+- S. Greenland 等，*Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations*，European Journal of Epidemiology 31: 337–350（2016），doi:[10.1007/s10654-016-0149-3](https://doi.org/10.1007/s10654-016-0149-3)（开放获取）。表中编号沿用原文。
+- A. Gelman, E. Loken, *The garden of forking paths: Why multiple comparisons can be a problem, even when there is no “fishing expedition” or “p-hacking” and the research hypothesis was posited ahead of time*（2013 年 11 月手稿）：<https://stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf>。
 
 ## [第 12 章　科研画图：一张图一个信息，别让图说谎](../chapters/ch12-scientific-figures.md)
 
