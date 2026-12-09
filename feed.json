@@ -51,7 +51,7 @@
     {
       "title": "第 12 章　科研画图：一张图一个信息，别让图说谎",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch12-scientific-figures/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "图的目的是传达一个主张。本章讲先定信息再画图、不误导读者的原则、配色与色盲友好、成功率类图的画法（带区间和原始点）、机器人论文常见的图类型，以及一份可运行的“坏图 vs 好图”示例。",
       "tags": [
         "方法全流程",
@@ -247,7 +247,7 @@
     {
       "title": "第 25 章　工具链底座：一个能撑三年的科研项目骨架",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch25-toolchain-foundation/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "把前面各章的方法落成工程习惯：环境与依赖、版本控制、配置与实验记录、测试、文献与写作工具、备份。附一个可运行的项目脚手架（examples/new_project.py）和一张“工具选择表”，并说明怎样用“工具情报”页选工具。",
       "tags": [
         "工具链实战",
@@ -263,7 +263,7 @@
     {
       "title": "第 26 章　真机与仿真实战：GO2 + PiPER + RealSense 的实验工作流",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch26-hardware-workflow/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "把前面各章的方法落到“四足 + 机械臂 + 深度相机”的具体硬件上：系统架构，GO2 的 SDK/网络/仿真，PiPER 的 CAN 与 SDK，RealSense 采集，rosbag2/MCAP 记录，手眼标定（附合成数据实验），一次抓取实验的协议，以及真机安全红线。所有硬件事实均来自官方仓库说明，未核实的写“待核实”。",
       "tags": [
         "工具链实战",
@@ -281,7 +281,7 @@
     {
       "title": "第 27 章　把一切串起来：从想法到答辩的 6 个月作战地图",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch27-roadmap/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "全书方法的总装：一张 26 周的路线图（以四足 + 机械臂精细抓取为假设性例子），每个阶段的产出、决策关口、风险登记表；开题后第一周的行动清单；以及“卡住了该翻哪一章”的速查表。",
       "tags": [
         "工具链实战",

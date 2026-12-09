@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **207** 条。
+共汇总 **213** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -155,6 +155,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - F. Crameri, G. E. Shephard, P. J. Heron, *The misuse of colour in science communication*, Nature Communications 11: 5444 (2020)：<https://doi.org/10.1038/s41467-020-19160-7>。
 - M. Okabe, K. Ito, *Color Universal Design (CUD) – How to make figures and presentations that are friendly to Colorblind people*：<https://jfly.uni-koeln.de/color/>。
 - B. Wong, *Points of view: Color blindness*, Nature Methods 8: 441 (2011)：<https://doi.org/10.1038/nmeth.1618>。
+- IEEE Author Center, *Resolution and Size*：<https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-graphics-for-your-article/resolution-and-size/>。
 
 ## [第 13 章　论文写作：先有骨架，再长肉，最后修剪](../chapters/ch13-paper-writing.md)
 
@@ -281,6 +282,12 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - Z. Lin, *Hidden Prompts in Manuscripts Exploit AI-Assisted Peer Review*，arXiv:2507.06185：<https://arxiv.org/abs/2507.06185>（内容取自摘要）。
 - 《中华人民共和国个人信息保护法》（2021 年 8 月 20 日通过，2021 年 11 月 1 日起施行），民政部网站转载中国人大网全文：<https://www.mca.gov.cn/zt/n2887/n2890/c1662004999980001371/content.html>；另见法制日报转载人民日报全文：<http://www.legaldaily.com.cn/government/content/2021-08/23/content_8586559.html>（第六、二十五、二十八条。说明：这两个页面我在本机直接抓取时均失败，条文内容是通过搜索引擎索引的这两个页面的正文核对的）。
 
+## [第 25 章　工具链底座：一个能撑三年的科研项目骨架](../chapters/ch25-toolchain-foundation.md)
+
+- Unitree Robotics, `unitree_ros2` README：<https://github.com/unitreerobotics/unitree_ros2>（系统与 ROS 2 版本对应表、CycloneDDS 0.10.2 说明；2026-12-10 读取）。
+- Unitree Robotics, `unitree_sdk2_python` 的 `setup.py`：<https://github.com/unitreerobotics/unitree_sdk2_python/blob/master/setup.py>（包名 `unitree_sdk2py`、`python_requires='>=3.8'`、依赖列表；2026-12-10 读取）。
+- ROS REP 2000, *ROS 2 Releases and Target Platforms*：<https://www.ros.org/reps/rep-2000.html>（Humble：May 2022 – May 2027，Ubuntu Jammy 22.04 为 Tier 1；Jazzy：May 2024 – May 2029，Ubuntu Noble 24.04 为 Tier 1）。
+
 ## [第 26 章　真机与仿真实战：GO2 + PiPER + RealSense 的实验工作流](../chapters/ch26-hardware-workflow.md)
 
 - Unitree Robotics, `unitree_sdk2_python` README：<https://github.com/unitreerobotics/unitree_sdk2_python>（2026-12-09 读取）。
@@ -291,4 +298,6 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - OpenCV 文档，*Camera Calibration and 3D Reconstruction*（含 `calibrateHandEye`）：<https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html>。
 - ROS 2, `rosbag2` README：<https://github.com/ros2/rosbag2>。
 - Foxglove, `mcap`：<https://github.com/foxglove/mcap>。
+- RealSense, *Stereo Depth Camera D405* 产品页：<https://realsenseai.com/stereo-depth-cameras/stereo-depth-camera-d405/>（2026-12-10 读取：Ideal Range 7 cm to 50 cm；Min-Z 7 cm @ 480p；Depth Accuracy ±2% at 50 cm；IMU: No）。
+- ROS REP 103, *Standard Units of Measure and Coordinate Conventions*：<https://www.ros.org/reps/rep-0103.html>。
 
