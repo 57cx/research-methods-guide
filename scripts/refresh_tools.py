@@ -67,7 +67,9 @@ def enrich(e):
                      archived=bool(d.get("archived")), maintenance=maint(pushed, d.get("archived")),
                      license=(d.get("license") or {}).get("spdx_id"),
                      gh_description=d.get("description"), full_name=d.get("full_name"),
-                     url=d.get("html_url") or e.get("url"), language=d.get("language"))
+                     url=d.get("html_url") or e.get("url"), language=d.get("language"),
+                     created_at=(d.get("created_at") or "")[:10],
+                     young=bool(d.get("created_at")) and (NOW - datetime.fromisoformat(d["created_at"].replace("Z", "+00:00"))).days < 270)
     else:
         st, _ = http(e["url"], {"Accept": "text/html"})
         if st == 405 or st == 0:
