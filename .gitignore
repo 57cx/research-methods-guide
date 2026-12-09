@@ -2,3 +2,4 @@ _site/
 docs/tools.json
 docs/assets/mermaid.min.js
 .venv/
+/docs/tools.json

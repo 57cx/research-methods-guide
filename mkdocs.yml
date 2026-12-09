@@ -42,14 +42,30 @@ markdown_extensions:
       alternate_style: true
   - pymdownx.highlight
   - tables
+  - footnotes
+  - def_list
   - toc:
       permalink: true
   - attr_list
   - md_in_html
+extra_css:
+  - assets/tools.css
 extra_javascript:
   - assets/mermaid.min.js
+  - assets/tools.js
 nav:
   - 首页: index.md
+  - 阅读指南: guide.md
+  - "第一部分　科研思想":
+      - "第 1 章　科研到底是什么：从“做题”到“做研究”": chapters/ch01-what-is-research.md
+      - "第 2 章　好问题与研究品味": chapters/ch02-good-problems-and-taste.md
+      - "第 3 章　批判性阅读与科研思维": chapters/ch03-critical-reading-and-thinking.md
+      - "第 4 章　科研诚信与学术规范（含 AI 使用边界）": chapters/ch04-integrity-and-norms.md
+      - "第 5 章　科研心态与节奏：失败、动力、止损与长期主义": chapters/ch05-mindset-and-rhythm.md
+  - "第二部分　方法全流程":
+      - "第 6 章　选题与缩题：从“方向”到“能在一年内做完的问题”": chapters/ch06-choosing-and-narrowing-topics.md
+      - "第 7 章　文献调研：从“读很多”到“读对、读透、读成地图”": chapters/ch07-literature-review.md
+  - 工具情报: tools/index.md
   - 案例研究：把论文讲成闭环:
       - 导读: case-study/index.md
       - 诊断报告: case-study/diagnosis.md
