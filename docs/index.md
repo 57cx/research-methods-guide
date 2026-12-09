@@ -32,11 +32,11 @@ flowchart LR
 - **找工具**：直接去[工具情报](tools/index.md)。
 - **备答辩**：[附录 E 问题库](appendix/appE-qa-bank.md)；**做统计**：[附录 F 速查](appendix/appF-stats-cheatsheet.md)；**查术语/模板/文献**：[附录 A](appendix/appA-glossary.md) / [B](appendix/appB-templates-index.md) / [C](appendix/appC-references.md)。
 
-完整的“按阶段阅读”表见[第 27 章 27.11 节](chapters/ch27-roadmap.md)。
+完整的“按阶段阅读”表见[第 27 章 27.17 节](chapters/ch27-roadmap.md)。
 
 ## 规模
 
-27 章正文约 20.4 万字（按汉字计），另有 6 个附录：术语表 98 条、模板与脚本索引、参考文献汇总 214 条、待核实清单、开题与答辩问题库、统计速查；工具情报 248 项（其中 219 项为 GitHub 项目，附实时 Star 与最近推送；29 项为非 GitHub 来源）；每章配有 Mermaid 图、清单、常见错误表、示例和逐条核对过的参考文献；可运行的 Python 脚本 32 个，放在仓库 `examples/`。
+27 章正文约 22.2 万字（按汉字计），另有 6 个附录：术语表 106 条、模板与脚本索引、参考文献汇总 220 条、待核实清单、开题与答辩问题库、统计速查；工具情报 248 项（其中 219 项为 GitHub 项目，附实时 Star 与最近推送；29 项为非 GitHub 来源）；每章配有 Mermaid 图、清单、常见错误表、示例和逐条核对过的参考文献；可运行的 Python 脚本 36 个，放在仓库 `examples/`。
 
 ## 三个承诺
 
