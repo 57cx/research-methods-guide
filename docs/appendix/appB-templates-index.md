@@ -14,32 +14,38 @@ tags: [附录, 模板, 清单, 脚本]
 | 用途 | 位置 |
 |---|---|
 | 好问题的 5 项检查清单 | [第 2 章 2.3](../chapters/ch02-good-problems-and-taste.md) |
-| 研究品味练习（Olah） | [第 2 章 2.12](../chapters/ch02-good-problems-and-taste.md) |
-| 一页“审稿式”评论 | [第 3 章 3.14](../chapters/ch03-critical-reading-and-thinking.md) |
-| AI 使用声明模板 | [第 4 章 4.12](../chapters/ch04-integrity-and-norms.md) |
-| 一个季度（12 周）的节奏模板 | [第 5 章 5.14](../chapters/ch05-mindset-and-rhythm.md) |
-| 失败案例复盘模板 | [第 5 章 5.17](../chapters/ch05-mindset-and-rhythm.md) |
+| 研究品味练习（Olah） | [第 2 章 2.14](../chapters/ch02-good-problems-and-taste.md) |
+| 问题与资源匹配表；候选问题打分表 | [第 2 章 2.10](../chapters/ch02-good-problems-and-taste.md)、[第 2 章 2.15](../chapters/ch02-good-problems-and-taste.md) |
+| 一页“审稿式”评论 | [第 3 章 3.18](../chapters/ch03-critical-reading-and-thinking.md) |
+| AI 使用声明模板 | [第 4 章 4.13](../chapters/ch04-integrity-and-norms.md) |
+| 一个季度（12 周）的节奏模板 | [第 5 章 5.16](../chapters/ch05-mindset-and-rhythm.md) |
+| 失败案例复盘模板 | [第 5 章 5.21](../chapters/ch05-mindset-and-rhythm.md) |
 | 选题备忘录（与导师讨论） | [第 6 章](../chapters/ch06-choosing-and-narrowing-topics.md) |
 | 问题—假设—指标卡 | [第 8 章 8.15](../chapters/ch08-questions-hypotheses-metrics.md) |
 | 实验设计文档骨架 | [第 9 章 9.17](../chapters/ch09-experiment-design.md) |
 | 正式实验偏离记录表 | [第 9 章 9.14](../chapters/ch09-experiment-design.md) |
-| 分层记录清单（必录 / 常录 / 按需） | [第 10 章 10.6](../chapters/ch10-execution-logging-reproducibility.md) |
-| 数据说明书（datasheet） | [第 10 章 10.15](../chapters/ch10-execution-logging-reproducibility.md) |
+| 分层记录清单（必录 / 常录 / 按需） | [第 10 章 10.7](../chapters/ch10-execution-logging-reproducibility.md) |
+| 数据说明书（datasheet） | [第 10 章 10.16](../chapters/ch10-execution-logging-reproducibility.md) |
 | 实验日志模板、复现性清单 | [第 10 章](../chapters/ch10-execution-logging-reproducibility.md) |
+| 失败后 24 小时 / 一周 / 一个月的应对表 | [第 5 章 5.8](../chapters/ch05-mindset-and-rhythm.md) |
 | 分析计划模板 | [第 11 章 11.21](../chapters/ch11-data-analysis-statistics.md) |
-| 整套论文图规划表 | [第 12 章 12.6](../chapters/ch12-scientific-figures.md) |
-| 三线表与数字写法 | [第 12 章 12.12](../chapters/ch12-scientific-figures.md) |
+| 整套论文图规划表 | [第 12 章 12.8](../chapters/ch12-scientific-figures.md) |
+| 三线表与数字写法 | [第 12 章 12.15](../chapters/ch12-scientific-figures.md) |
 | 摘要与引言的故事骨架 | [第 14 章 14.11](../chapters/ch14-storyline-and-closed-loop.md) |
 | 回复信结构与模板 | [第 15 章 15.11](../chapters/ch15-submission-and-rebuttal.md) |
 | 开题报告完整骨架（抓取方向） | [第 16 章 16.4](../chapters/ch16-thesis-proposal.md) |
 | 导师汇报一页纸 | [第 18 章 18.7](../chapters/ch18-time-and-advisor.md) |
-| 延期的早期信号自查表 | [第 18 章 18.13](../chapters/ch18-time-and-advisor.md) |
-| 学位论文写作时间表 | [第 18 章 18.18](../chapters/ch18-time-and-advisor.md) |
-| 交接文档 HANDOVER.md 模板 | [第 25 章 25.16](../chapters/ch25-toolchain-foundation.md) |
+| 收到导师意见的“记录—分类—确认”；难开口之事的谈话结构 | [第 18 章 18.10](../chapters/ch18-time-and-advisor.md)、[第 18 章 18.16](../chapters/ch18-time-and-advisor.md) |
+| 延期的早期信号自查表 | [第 18 章 18.14](../chapters/ch18-time-and-advisor.md) |
+| 学位论文写作时间表 | [第 18 章 18.20](../chapters/ch18-time-and-advisor.md) |
+| 交接文档 HANDOVER.md 模板 | [第 25 章 25.22](../chapters/ch25-toolchain-foundation.md) |
 | 每天开机与收工两张清单 | [第 26 章 26.2](../chapters/ch26-hardware-workflow.md) |
-| 一页纸实验协议 | [第 26 章 26.10](../chapters/ch26-hardware-workflow.md) |
-| 故障排查表 | [第 26 章 26.11](../chapters/ch26-hardware-workflow.md) |
+| 一页纸实验协议 | [第 26 章 26.14](../chapters/ch26-hardware-workflow.md) |
+| 故障排查表 | [第 26 章 26.15](../chapters/ch26-hardware-workflow.md) |
 | 26 周路线图与风险登记表 | [第 27 章](../chapters/ch27-roadmap.md) |
+| 关口评审证据包 | [第 27 章 27.3](../chapters/ch27-roadmap.md) |
+| 第一个月周计划 | [第 27 章 27.10](../chapters/ch27-roadmap.md) |
+| 决策日志与一页“作战地图” | [第 27 章 27.19](../chapters/ch27-roadmap.md) |
 
 ## B.2 提示词模板（第三部分）
 
@@ -88,3 +94,7 @@ tags: [附录, 模板, 清单, 脚本]
 | `success_rate_errorbar_demo.py` | 标准差、标准误与 Wilson 区间三种误差线对比 | 第 23 章 |
 | `env_check.py` | 实验前的环境体检（只检查、不修改系统） | 第 25 章 |
 | `depth_quality.py` | 深度相机数据质量体检（附合成数据演示） | 第 26 章 |
+| `handeye_validate.py` | 手眼标定的验证实验：五种方法对比、旋转范围与验证残差的噪声底 | 第 26 章 |
+| `figure_check.py` | 色板亮度对比检查、PDF 的版面尺寸与字体类型检查 | 第 12 章 |
+| `config_layers.py` | 分层配置：默认值 + 实验文件 + 命令行覆盖，合成后落盘并打哈希 | 第 25 章 |
+| `fake_robot_demo.py` | “假机械臂”替身与指令守卫的 pytest 测试 | 第 25 章 |

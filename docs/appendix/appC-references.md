@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **214** 条。
+共汇总 **220** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -26,6 +26,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - R. W. Hamming, *You and Your Research*：<https://www.cs.virginia.edu/~robins/YouAndYourResearch.html>（重要问题与攻击路径、10–20 个问题、开门工作等段落）。
 - C. Si, D. Yang, T. Hashimoto, *Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers*，arXiv:2409.04109：<https://arxiv.org/abs/2409.04109>。
 - C. Olah, *Research Taste Exercises*（2021-01-09，作者自述为“rough note”）：<https://colah.github.io/notes/taste/>。
+- U. Alon, *How to choose a good scientific problem*, Molecular Cell 35(6): 726–728 (2009)，DOI：<https://doi.org/10.1016/j.molcel.2009.09.013>（仅核对了 Europe PMC 收录的摘要，未读全文）。
 
 ## [第 3 章　批判性阅读与科研思维](../chapters/ch03-critical-reading-and-thinking.md)
 
@@ -38,6 +39,8 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - Z. C. Lipton, J. Steinhardt, *Troubling Trends in Machine Learning Scholarship*，arXiv:1807.03341：<https://arxiv.org/abs/1807.03341>。
 - J. Steinhardt, *Research as a Stochastic Decision Process*：<https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html>。
 - R. Geirhos 等，*Shortcut learning in deep neural networks*, Nature Machine Intelligence 2(11): 665–673 (2020)，DOI：<https://doi.org/10.1038/s42256-020-00257-z>；预印本 arXiv:2004.07780：<https://arxiv.org/abs/2004.07780>（内容取自摘要）。
+- J. P. A. Ioannidis, *Why most published research findings are false*, PLOS Medicine 2(8): e124 (2005)，DOI：<https://doi.org/10.1371/journal.pmed.0020124>（内容取自摘要；下表的数字是我用基本贝叶斯公式自己计算的）。
+- S. Greenland 等，*Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations*, European Journal of Epidemiology 31(4): 337–350 (2016)，DOI：<https://doi.org/10.1007/s10654-016-0149-3>（内容取自摘要；PMC 全文页面我这次没能取到）。
 
 ## [第 4 章　科研诚信与学术规范（含 AI 使用边界）](../chapters/ch04-integrity-and-norms.md)
 
@@ -56,6 +59,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - 《生成式人工智能服务管理暂行办法》，中国政府网：<https://www.gov.cn/zhengce/zhengceku/202307/content_6891752.htm>。
 - N. L. Kerr, *HARKing: Hypothesizing After the Results are Known*, Personality and Social Psychology Review 2(3): 196–217 (1998)，DOI：<https://doi.org/10.1207/s15327957pspr0203_4>（内容取自摘要）。
 - M. Rossner, K. M. Yamada, *What’s in a picture? The temptation of image manipulation*, Journal of Cell Biology 166(1): 11–15 (2004)，DOI：<https://doi.org/10.1083/jcb.200406019>；全文：<https://pmc.ncbi.nlm.nih.gov/articles/PMC2172141/>。
+- D. Fanelli, *How many scientists fabricate and falsify research? A systematic review and meta-analysis of survey data*, PLOS ONE 4(5): e5738 (2009)，DOI：<https://doi.org/10.1371/journal.pone.0005738>（内容取自 Europe PMC 收录的摘要；全文页面我这次没能取到）。
 
 ## [第 5 章　科研心态与节奏：失败、动力、止损与长期主义](../chapters/ch05-mindset-and-rhythm.md)
 
@@ -66,6 +70,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - A. Karpathy, *A Survival Guide to a PhD*（2016-09-07）：<https://karpathy.github.io/2016/09/07/phd/>（“Be ambitious: the sublinear scaling of hardness”“cockroach papers”等）。
 - T. M. Evans 等，*Evidence for a mental health crisis in graduate education*, Nature Biotechnology 36, 282–284 (2018)：<https://www.nature.com/articles/nbt.4089>（我仅读到页面摘要，未核对正文数据）。
 - P. R. Clance, S. A. Imes, *The imposter phenomenon in high achieving women: Dynamics and therapeutic intervention*, Psychotherapy: Theory, Research & Practice 15(3): 241–247 (1978)，DOI：<https://doi.org/10.1037/h0086006>（仅核对了题录信息）。
+- T. Erren, P. Cullen, M. Erren, P. E. Bourne, *Ten Simple Rules for Doing Your Best Research, According to Hamming*, PLoS Computational Biology 3(10): e213 (2007)，DOI：<https://doi.org/10.1371/journal.pcbi.0030213>（PMC 全文页面，2026-12-10 读取）。
 
 ## [第 6 章　选题与缩题：从“方向”到“能在一年内做完的问题”](../chapters/ch06-choosing-and-narrowing-topics.md)
 
@@ -157,6 +162,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - M. Okabe, K. Ito, *Color Universal Design (CUD) – How to make figures and presentations that are friendly to Colorblind people*：<https://jfly.uni-koeln.de/color/>。
 - B. Wong, *Points of view: Color blindness*, Nature Methods 8: 441 (2011)：<https://doi.org/10.1038/nmeth.1618>。
 - IEEE Author Center, *Resolution and Size*：<https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-graphics-for-your-article/resolution-and-size/>。
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.1*：<https://www.w3.org/TR/WCAG21/>（2026-12-10 读取：相对亮度与对比度的定义；成功标准 1.4.11 Non-text Contrast 要求图形对象与相邻颜色对比度至少 3:1）。
 
 ## [第 13 章　论文写作：先有骨架，再长肉，最后修剪](../chapters/ch13-paper-writing.md)
 
