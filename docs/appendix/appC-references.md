@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **167** 条。
+共汇总 **171** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -228,18 +228,22 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - J. Becker 等（METR），*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*，arXiv:2507.09089：<https://arxiv.org/abs/2507.09089>（内容取自摘要）。
 - H. Pearce 等，*Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions*，arXiv:2108.09293：<https://arxiv.org/abs/2108.09293>（内容取自摘要）。
 - J. Liang 等，*Code as Policies: Language Model Programs for Embodied Control*，arXiv:2209.07753：<https://arxiv.org/abs/2209.07753>（内容取自摘要）。
+- G. Wilson 等，*Best Practices for Scientific Computing*，PLOS Biology 12(1): e1001745（2014），doi:[10.1371/journal.pbio.1001745](https://doi.org/10.1371/journal.pbio.1001745)。
 
 ## [第 23 章　AI 辅助写作、翻译与绘图：润色可以，思想不能外包](../chapters/ch23-ai-for-writing-and-figures.md)
 
 - Springer Nature / Nature Portfolio, *Artificial Intelligence (editorial policies)*：<https://www.nature.com/nature-portfolio/editorial-policies/ai>（取自 2026-12-09 页面内容；政策会更新，请以官网为准）。
 - 《规范研究生学位论文与实践成果中人工智能工具使用指南》（2026-05-14），电子科技大学研究生院托管 PDF：<https://gr.uestc.edu.cn/attached/papers/13/202605/%E8%A7%84%E8%8C%83%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E4%B8%8E%E5%AE%9E%E8%B7%B5%E6%88%90%E6%9E%9C%E4%B8%AD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97_181418513961.pdf>（第五、六、七条）。
 - W. Liang 等，*GPT detectors are biased against non-native English writers*，Patterns，2023，DOI：<https://doi.org/10.1016/j.patter.2023.100779>；arXiv：<https://arxiv.org/abs/2304.02819>。
+- W. Liang 等，*Mapping the Increasing Use of LLMs in Scientific Papers*，arXiv:2404.01268：<https://arxiv.org/abs/2404.01268>（依据摘要）。
+- D. Kobak 等，*Delving into LLM-assisted writing in biomedical publications through excess vocabulary*，arXiv:2406.07016：<https://arxiv.org/abs/2406.07016>（依据摘要与 v5 正文中的词例）。
 
 ## [第 24 章　AI 辅助投稿、开题与答辩，以及全程的 AI 使用治理](../chapters/ch24-ai-for-submission-defense-governance.md)
 
 - *NeurIPS 2025 Policy on the Use of Large Language Models*：<https://neurips.cc/Conferences/2025/LLM>（作者与审稿人两部分；取自 2026-12-09 页面）。
 - Springer Nature / Nature Portfolio, *Artificial Intelligence (editorial policies)*：<https://www.nature.com/nature-portfolio/editorial-policies/ai>（取自 2026-12-09 页面；政策会更新）。
 - 《规范研究生学位论文与实践成果中人工智能工具使用指南》（2026-05-14），电子科技大学研究生院托管 PDF：<https://gr.uestc.edu.cn/attached/papers/13/202605/%E8%A7%84%E8%8C%83%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E4%B8%8E%E5%AE%9E%E8%B7%B5%E6%88%90%E6%9E%9C%E4%B8%AD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97_181418513961.pdf>（第三、四、七、八条）。
+- W. Liang 等，*Can large language models provide useful feedback on research papers? A large-scale empirical analysis*，arXiv:2310.01783：<https://arxiv.org/abs/2310.01783>（依据摘要）。
 
 ## [第 26 章　真机与仿真实战：GO2 + PiPER + RealSense 的实验工作流](../chapters/ch26-hardware-workflow.md)
 
