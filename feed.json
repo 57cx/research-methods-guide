@@ -23,7 +23,7 @@
     {
       "title": "第 10 章　执行、记录与可复现：让半年后的你（和别人）能重做这个实验",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch10-execution-logging-reproducibility/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "项目目录结构、实验日志、版本与随机种子、机器人数据（rosbag2/MCAP）记录、复现性清单，以及一个可以直接用的最小运行记录器脚本。",
       "tags": [
         "方法全流程",
@@ -136,7 +136,7 @@
     {
       "title": "第 18 章　时间管理与导师沟通：把研究生这几年管好",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch18-time-and-advisor/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "硕士阶段的时间线与关键节点，计划谬误与估时方法，周计划与研究日志，向导师汇报的一页纸模板，如何管理双方预期，出问题时怎么办，以及教育部《研究生导师指导行为准则》里与你相关的条款。",
       "tags": [
         "方法全流程",
