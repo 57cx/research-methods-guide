@@ -1,0 +1,446 @@
+{
+  "articles": [
+    {
+      "title": "工具情报：可搜索、可筛选的科研与 AI 工具清单",
+      "url": "https://57cx.github.io/research-methods-guide/tools/",
+      "date": "2026-12-09",
+      "summary": "248 个工具，含用途、阶段、难度、Star 数与最近维护情况，并标注对机器人方向的特别用处。",
+      "tags": [
+        "工具情报"
+      ]
+    },
+    {
+      "title": "第 1 章　科研到底是什么：从“做题”到“做研究”",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch01-what-is-research/",
+      "date": "2026-12-09",
+      "summary": "读研和读本科最大的区别，是问题没有标准答案。这一章把“研究”拆成问题、方法、证据三件事，讲清工科研究和工程开发的边界，以及硕士学位到底要你证明什么。",
+      "tags": [
+        "科研思想",
+        "入门",
+        "学位要求"
+      ]
+    },
+    {
+      "title": "第 10 章　执行、记录与可复现：让半年后的你（和别人）能重做这个实验",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch10-execution-logging-reproducibility/",
+      "date": "2026-12-09",
+      "summary": "项目目录结构、实验日志、版本与随机种子、机器人数据（rosbag2/MCAP）记录、复现性清单，以及一个可以直接用的最小运行记录器脚本。",
+      "tags": [
+        "方法全流程",
+        "可复现",
+        "实验日志",
+        "版本控制",
+        "数据管理",
+        "rosbag2"
+      ]
+    },
+    {
+      "title": "第 11 章　数据分析与统计：别让“显著”替你思考",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch11-data-analysis-statistics/",
+      "date": "2026-12-09",
+      "summary": "用估计代替只看 p 值：区间、效应量、配对设计、McNemar 与配对自助法、多重比较、失败模式分析，以及 ASA 对 p 值的六条原则。附带可运行的合成数据示例。",
+      "tags": [
+        "方法全流程",
+        "统计",
+        "置信区间",
+        "配对检验",
+        "多重比较",
+        "p值"
+      ]
+    },
+    {
+      "title": "第 12 章　科研画图：一张图一个信息，别让图说谎",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch12-scientific-figures/",
+      "date": "2026-12-09",
+      "summary": "图的目的是传达一个主张。本章讲先定信息再画图、不误导读者的原则、配色与色盲友好、成功率类图的画法（带区间和原始点）、机器人论文常见的图类型，以及一份可运行的“坏图 vs 好图”示例。",
+      "tags": [
+        "方法全流程",
+        "画图",
+        "数据可视化",
+        "配色",
+        "matplotlib"
+      ]
+    },
+    {
+      "title": "第 13 章　论文写作：先有骨架，再长肉，最后修剪",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch13-paper-writing/",
+      "date": "2026-12-09",
+      "summary": "写作不是“实验做完后的整理”，而是思考的一部分。本章讲写作流程（大纲→图→初稿→逆向大纲→修改）、各部分的功能与写法（摘要、引言、相关工作、方法、实验、讨论）、段落的 C-C-C 结构、中国学生的英文写作常见问题，以及学位论文与期刊论文的区别。",
+      "tags": [
+        "方法全流程",
+        "论文写作",
+        "摘要",
+        "引言",
+        "相关工作",
+        "LaTeX"
+      ]
+    },
+    {
+      "title": "第 14 章　如何讲好一篇论文：故事线与闭环",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch14-storyline-and-closed-loop/",
+      "date": "2026-12-09",
+      "summary": "论文是一个论证。本章讲“问题 → 缺口 → 洞见 → 方法 → 每个主张一个证据 → 局限 → 回到问题”的闭环：主张–证据矩阵、贡献陈述、Figure 1、摘要与引言骨架、审稿人怎么读，并链接到一篇真实初稿的“诊断—重写”案例研究。",
+      "tags": [
+        "方法全流程",
+        "故事线",
+        "闭环",
+        "主张证据对齐",
+        "贡献",
+        "Figure 1",
+        "审稿人"
+      ]
+    },
+    {
+      "title": "第 15 章　投稿与审稿回复：选刊、合规、读懂审稿意见、写好回复信",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch15-submission-and-rebuttal/",
+      "date": "2026-12-09",
+      "summary": "怎么选投稿目标、避开掠夺性期刊、遵守一稿多投与匿名规则；收到审稿意见后怎么分类、怎么回应、怎么补实验；附点对点回复信模板与示例。",
+      "tags": [
+        "方法全流程",
+        "投稿",
+        "审稿",
+        "回复信",
+        "rebuttal",
+        "学术规范"
+      ]
+    },
+    {
+      "title": "第 16 章　开题报告：从“交材料”到“一次诚实的可行性论证”",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch16-thesis-proposal/",
+      "date": "2026-12-09",
+      "summary": "开题到底考什么？四所高校/学院的真实规定对比；开题报告每个部分怎么写（含以四足+机械臂抓取为例的完整示范骨架）；创新点、技术路线、可行性与进度；20 个高频问题；被要求修改的常见原因与自评表。",
+      "tags": [
+        "方法全流程",
+        "开题",
+        "开题报告",
+        "开题答辩",
+        "创新点",
+        "技术路线",
+        "可行性"
+      ]
+    },
+    {
+      "title": "第 17 章　答辩：开题、预答辩与学位论文答辩怎么讲、怎么答",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch17-defense/",
+      "date": "2026-12-09",
+      "summary": "学位法对答辩的规定，答辩的底层逻辑，PPT 结构与时间分配，讲稿与排练，问答的四种回应方式，AI 使用质询的准备，以及从开题答辩到学位论文答辩的差异。",
+      "tags": [
+        "方法全流程",
+        "答辩",
+        "PPT",
+        "问答",
+        "学位法",
+        "AI使用质询"
+      ]
+    },
+    {
+      "title": "第 18 章　时间管理与导师沟通：把研究生这几年管好",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch18-time-and-advisor/",
+      "date": "2026-12-09",
+      "summary": "硕士阶段的时间线与关键节点，计划谬误与估时方法，周计划与研究日志，向导师汇报的一页纸模板，如何管理双方预期，出问题时怎么办，以及教育部《研究生导师指导行为准则》里与你相关的条款。",
+      "tags": [
+        "方法全流程",
+        "时间管理",
+        "导师沟通",
+        "汇报",
+        "研究生导师指导行为准则"
+      ]
+    },
+    {
+      "title": "第 19 章　AI 辅助科研总论：能做什么、不能做什么、怎么验证",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch19-ai-overview/",
+      "date": "2026-12-09",
+      "summary": "把 AI 当作一个会说话但不对事实负责的实习生：三类任务与可验证性阶梯，幻觉与伪造引用的证据，检索增强不等于不会错，一套通用的“生成—验证—记录”协议，以及隐私与合规红线。",
+      "tags": [
+        "AI辅助科研",
+        "幻觉",
+        "伪造引用",
+        "验证协议",
+        "RAG",
+        "隐私"
+      ]
+    },
+    {
+      "title": "第 2 章　好问题与研究品味",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch02-good-problems-and-taste/",
+      "date": "2026-12-09",
+      "summary": "好问题不是想出来的灵感，而是一套可以检查的条件。这一章讲“重要、新、可着手、可检验”四条标准，目标驱动与想法驱动两种选题方式，以及怎么一点点训练“研究品味”。",
+      "tags": [
+        "科研思想",
+        "选题",
+        "研究品味"
+      ]
+    },
+    {
+      "title": "第 20 章　AI 辅助选题与头脑风暴：当“发散器”和“挑刺者”，别当“决策者”",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch20-ai-for-topic-selection/",
+      "date": "2026-12-09",
+      "summary": "选题阶段 AI 最有用的三个角色（发散器、类比器、挑刺者）与三个陷阱（平均答案、新颖性错觉、可行性幻觉）；一套“先自己写一页纸、再让 AI 挑刺”的工作流；三个提示词模板与一个抓取方向的假设性示范。",
+      "tags": [
+        "AI辅助科研",
+        "选题",
+        "头脑风暴",
+        "提示词",
+        "Heilmeier",
+        "可行性"
+      ]
+    },
+    {
+      "title": "第 21 章　AI 辅助文献调研：加速阅读，但每一条引用都要亲自验真",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch21-ai-for-literature/",
+      "date": "2026-12-09",
+      "summary": "AI 在文献调研中的四类用法（检索入口、摘要、结构化抽取、阅读陪练）和各自风险；伪造引用的核验流程与可运行的 Crossref 核验脚本；三个提示词模板；本地/私有知识库的用法；国内外规范对“引用核实”的要求。",
+      "tags": [
+        "AI辅助科研",
+        "文献调研",
+        "伪造引用",
+        "Crossref",
+        "核验",
+        "知识库"
+      ]
+    },
+    {
+      "title": "第 22 章　AI 辅助实验、编程与数据分析：快写代码，慢信结果",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch22-ai-for-experiments-code-analysis/",
+      "date": "2026-12-09",
+      "summary": "AI 编程助手的真实收益与风险（随机对照实验证据），科研代码的“测试金字塔”，真机安全红线，让 AI 参与统计分析的正确姿势（含一个小样本区间的反例演示），三个提示词模板。",
+      "tags": [
+        "AI辅助科研",
+        "编程助手",
+        "代码审查",
+        "数据分析",
+        "统计",
+        "真机安全"
+      ]
+    },
+    {
+      "title": "第 23 章　AI 辅助写作、翻译与绘图：润色可以，思想不能外包",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch23-ai-for-writing-and-figures/",
+      "date": "2026-12-09",
+      "summary": "写作环节的绿/黄/红划分；中英文互译与润色的安全流程（回译、术语表、diff 与自动报警脚本）；AI 检测的局限；绘图代码生成与“生成式图像不能充当数据”的红线；三个提示词模板与一个可运行的“改写报警器”。",
+      "tags": [
+        "AI辅助科研",
+        "写作",
+        "润色",
+        "翻译",
+        "绘图",
+        "AI检测",
+        "披露"
+      ]
+    },
+    {
+      "title": "第 24 章　AI 辅助投稿、开题与答辩，以及全程的 AI 使用治理",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch24-ai-for-submission-defense-governance/",
+      "date": "2026-12-09",
+      "summary": "投稿与审稿回复中 AI 能做什么（模拟审稿、回复信结构检查）与审稿人不能做什么（保密）；开题、答辩的“模拟评委”用法；国内外政策对披露要求的差异（NeurIPS 与国内指南对照）；一个 AI 使用记录脚本与声明草稿生成；全流程治理清单。",
+      "tags": [
+        "AI辅助科研",
+        "投稿",
+        "审稿",
+        "开题",
+        "答辩",
+        "披露",
+        "使用记录",
+        "治理"
+      ]
+    },
+    {
+      "title": "第 25 章　工具链底座：一个能撑三年的科研项目骨架",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch25-toolchain-foundation/",
+      "date": "2026-12-09",
+      "summary": "把前面各章的方法落成工程习惯：环境与依赖、版本控制、配置与实验记录、测试、文献与写作工具、备份。附一个可运行的项目脚手架（examples/new_project.py）和一张“工具选择表”，并说明怎样用“工具情报”页选工具。",
+      "tags": [
+        "工具链实战",
+        "环境管理",
+        "Git",
+        "配置",
+        "实验记录",
+        "Zotero",
+        "LaTeX",
+        "备份"
+      ]
+    },
+    {
+      "title": "第 26 章　真机与仿真实战：GO2 + PiPER + RealSense 的实验工作流",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch26-hardware-workflow/",
+      "date": "2026-12-09",
+      "summary": "把前面各章的方法落到“四足 + 机械臂 + 深度相机”的具体硬件上：系统架构，GO2 的 SDK/网络/仿真，PiPER 的 CAN 与 SDK，RealSense 采集，rosbag2/MCAP 记录，手眼标定（附合成数据实验），一次抓取实验的协议，以及真机安全红线。所有硬件事实均来自官方仓库说明，未核实的写“待核实”。",
+      "tags": [
+        "工具链实战",
+        "Unitree GO2",
+        "AgileX PiPER",
+        "RealSense",
+        "ROS2",
+        "MuJoCo",
+        "手眼标定",
+        "rosbag2",
+        "MCAP",
+        "真机安全"
+      ]
+    },
+    {
+      "title": "第 27 章　把一切串起来：从想法到答辩的 6 个月作战地图",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch27-roadmap/",
+      "date": "2026-12-09",
+      "summary": "全书方法的总装：一张 26 周的路线图（以四足 + 机械臂精细抓取为假设性例子），每个阶段的产出、决策关口、风险登记表；开题后第一周的行动清单；以及“卡住了该翻哪一章”的速查表。",
+      "tags": [
+        "工具链实战",
+        "路线图",
+        "里程碑",
+        "决策关口",
+        "风险登记",
+        "速查"
+      ]
+    },
+    {
+      "title": "第 3 章　批判性阅读与科研思维",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch03-critical-reading-and-thinking/",
+      "date": "2026-12-09",
+      "summary": "怎么读论文不浪费时间，怎么看穿“漂亮的表格”。Keshav 三遍法、主张-证据拆解表、机器人论文的批判性问题清单，以及你自己做研究时的“反驳自己”习惯。",
+      "tags": [
+        "科研思想",
+        "读论文",
+        "批判性思维"
+      ]
+    },
+    {
+      "title": "第 4 章　科研诚信与学术规范（含 AI 使用边界）",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch04-integrity-and-norms/",
+      "date": "2026-12-09",
+      "summary": "国内学位与学术不端的法规怎么规定，数据诚信怎么落到每天的实验记录，署名与引用的底线，以及 2026 年 5 月发布的《规范研究生学位论文与实践成果中人工智能工具使用指南》到底要你做什么。",
+      "tags": [
+        "科研思想",
+        "学术诚信",
+        "AI规范",
+        "学位法"
+      ]
+    },
+    {
+      "title": "第 5 章　科研心态与节奏：失败、动力、止损与长期主义",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch05-mindset-and-rhythm/",
+      "date": "2026-12-09",
+      "summary": "研究的大部分时间是在“不知道行不行”里度过的。这一章讲怎么安排风险、怎么留动量、怎么设止损线、怎么在研二这种“既要开题又要出结果”的阶段保持节奏和心态。",
+      "tags": [
+        "科研思想",
+        "心态",
+        "时间节奏",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "第 6 章　选题与缩题：从“方向”到“能在一年内做完的问题”",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch06-choosing-and-narrowing-topics/",
+      "date": "2026-12-09",
+      "summary": "用 Heilmeier 八问检查选题，用“五刀缩题法”把大方向切成可验证的问题，用可行性审计和打分矩阵在候选之间做取舍，并学会拿着一页纸去找导师谈。",
+      "tags": [
+        "方法全流程",
+        "选题",
+        "缩题",
+        "可行性",
+        "Heilmeier"
+      ]
+    },
+    {
+      "title": "第 7 章　文献调研：从“读很多”到“读对、读透、读成地图”",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch07-literature-review/",
+      "date": "2026-12-09",
+      "summary": "文献调研的真正目的是三件事：画地图、找缺口、拿基线与指标。本章给出检索、滚雪球、筛选、文献矩阵到缺口陈述的完整流程，并附一个用 OpenAlex 做前后向引文追踪的可运行脚本。",
+      "tags": [
+        "方法全流程",
+        "文献调研",
+        "滚雪球",
+        "系统综述",
+        "文献矩阵"
+      ]
+    },
+    {
+      "title": "第 8 章　研究问题、假设与指标：把“缺口”变成可以被检验的句子",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch08-questions-hypotheses-metrics/",
+      "date": "2026-12-09",
+      "summary": "从文献缺口到研究问题，再到可证伪的假设和可测量的指标。用 GQM 把目标拆成指标，用 Wilson 区间决定成功率要测多少次，并写出一张“问题—假设—指标卡”。",
+      "tags": [
+        "方法全流程",
+        "研究问题",
+        "假设",
+        "指标",
+        "GQM",
+        "成功率"
+      ]
+    },
+    {
+      "title": "第 9 章　实验设计：让实验能回答问题，也能让你“输”",
+      "url": "https://57cx.github.io/research-methods-guide/chapters/ch09-experiment-design/",
+      "date": "2026-12-09",
+      "summary": "实验是为主张服务的论证。本章讲实验类型、控制变量与随机化、公平的基线对比、消融矩阵、样本量与功效（含模拟结果）、数据泄漏，以及一个把实验预算算清楚的完整示例。",
+      "tags": [
+        "方法全流程",
+        "实验设计",
+        "基线",
+        "消融",
+        "功效",
+        "数据泄漏"
+      ]
+    },
+    {
+      "title": "附录 A　术语表（中英对照）",
+      "url": "https://57cx.github.io/research-methods-guide/appendix/appA-glossary/",
+      "date": "2026-12-09",
+      "summary": "全书用到的科研方法、统计、机器人与 AI 相关术语的中英对照与一句话解释，便于阅读英文论文与写作。",
+      "tags": [
+        "附录",
+        "术语表"
+      ]
+    },
+    {
+      "title": "附录 B　模板、清单与脚本索引",
+      "url": "https://57cx.github.io/research-methods-guide/appendix/appB-templates-index/",
+      "date": "2026-12-09",
+      "summary": "全书所有可直接套用的模板、清单、提示词与可运行脚本的索引，按用途分组并指向所在章节。",
+      "tags": [
+        "附录",
+        "模板",
+        "清单",
+        "脚本"
+      ]
+    },
+    {
+      "title": "附录 C　全书参考文献总表（按章）",
+      "url": "https://57cx.github.io/research-methods-guide/appendix/appC-references/",
+      "date": "2026-12-09",
+      "summary": "把各章“参考与延伸阅读”里的条目按章汇总，方便一次性查阅与批量检查链接。",
+      "tags": []
+    },
+    {
+      "title": "附录 D　待核实与已知局限清单",
+      "url": "https://57cx.github.io/research-methods-guide/appendix/appD-to-verify/",
+      "date": "2026-12-09",
+      "summary": "全书中我没能完全核实、或需要你自己再确认的内容汇总（自动从各章抽取含“待核实”的段落）。",
+      "tags": []
+    },
+    {
+      "title": "附录 E　开题与答辩问题库（附回答思路）",
+      "url": "https://57cx.github.io/research-methods-guide/appendix/appE-qa-bank/",
+      "date": "2026-12-09",
+      "summary": "50 个开题、预答辩、学位论文答辩中常见的提问，按“选题、创新、方法、实验、统计、工程、AI 使用、个人贡献”分组，每题说明评委想检验什么、回答的思路，并用四足机器人+机械臂精细抓取作为（假设性的）示例。",
+      "tags": [
+        "附录",
+        "答辩",
+        "开题",
+        "问答",
+        "机器人"
+      ]
+    },
+    {
+      "title": "附录 F　统计方法速查：什么情况用什么",
+      "url": "https://57cx.github.io/research-methods-guide/appendix/appF-stats-cheatsheet/",
+      "date": "2026-12-09",
+      "summary": "一页决策表（数据类型×设计→方法），加上 Wilson 区间、精确 McNemar、成对 bootstrap、置换检验、Holm 校正、样本量估计的公式与可运行的纯标准库代码（含自检输出）。",
+      "tags": [
+        "附录",
+        "统计",
+        "速查",
+        "机器人实验"
+      ]
+    }
+  ]
+}

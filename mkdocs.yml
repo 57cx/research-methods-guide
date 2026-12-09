@@ -65,6 +65,35 @@ nav:
   - "第二部分　方法全流程":
       - "第 6 章　选题与缩题：从“方向”到“能在一年内做完的问题”": chapters/ch06-choosing-and-narrowing-topics.md
       - "第 7 章　文献调研：从“读很多”到“读对、读透、读成地图”": chapters/ch07-literature-review.md
+      - "第 8 章　研究问题、假设与指标：把“缺口”变成可以被检验的句子": chapters/ch08-questions-hypotheses-metrics.md
+      - "第 9 章　实验设计：让实验能回答问题，也能让你“输”": chapters/ch09-experiment-design.md
+      - "第 10 章　执行、记录与可复现：让半年后的你（和别人）能重做这个实验": chapters/ch10-execution-logging-reproducibility.md
+      - "第 11 章　数据分析与统计：别让“显著”替你思考": chapters/ch11-data-analysis-statistics.md
+      - "第 12 章　科研画图：一张图一个信息，别让图说谎": chapters/ch12-scientific-figures.md
+      - "第 13 章　论文写作：先有骨架，再长肉，最后修剪": chapters/ch13-paper-writing.md
+      - "第 14 章　如何讲好一篇论文：故事线与闭环": chapters/ch14-storyline-and-closed-loop.md
+      - "第 15 章　投稿与审稿回复：选刊、合规、读懂审稿意见、写好回复信": chapters/ch15-submission-and-rebuttal.md
+      - "第 16 章　开题报告：从“交材料”到“一次诚实的可行性论证”": chapters/ch16-thesis-proposal.md
+      - "第 17 章　答辩：开题、预答辩与学位论文答辩怎么讲、怎么答": chapters/ch17-defense.md
+      - "第 18 章　时间管理与导师沟通：把研究生这几年管好": chapters/ch18-time-and-advisor.md
+  - "第三部分　AI 辅助科研":
+      - "第 19 章　AI 辅助科研总论：能做什么、不能做什么、怎么验证": chapters/ch19-ai-overview.md
+      - "第 20 章　AI 辅助选题与头脑风暴：当“发散器”和“挑刺者”，别当“决策者”": chapters/ch20-ai-for-topic-selection.md
+      - "第 21 章　AI 辅助文献调研：加速阅读，但每一条引用都要亲自验真": chapters/ch21-ai-for-literature.md
+      - "第 22 章　AI 辅助实验、编程与数据分析：快写代码，慢信结果": chapters/ch22-ai-for-experiments-code-analysis.md
+      - "第 23 章　AI 辅助写作、翻译与绘图：润色可以，思想不能外包": chapters/ch23-ai-for-writing-and-figures.md
+      - "第 24 章　AI 辅助投稿、开题与答辩，以及全程的 AI 使用治理": chapters/ch24-ai-for-submission-defense-governance.md
+  - "第四部分　工具链实战":
+      - "第 25 章　工具链底座：一个能撑三年的科研项目骨架": chapters/ch25-toolchain-foundation.md
+      - "第 26 章　真机与仿真实战：GO2 + PiPER + RealSense 的实验工作流": chapters/ch26-hardware-workflow.md
+      - "第 27 章　把一切串起来：从想法到答辩的 6 个月作战地图": chapters/ch27-roadmap.md
+  - "附录":
+      - "附录 A　术语表（中英对照）": appendix/appA-glossary.md
+      - "附录 B　模板、清单与脚本索引": appendix/appB-templates-index.md
+      - "附录 C　全书参考文献总表（按章）": appendix/appC-references.md
+      - "附录 D　待核实与已知局限清单": appendix/appD-to-verify.md
+      - "附录 E　开题与答辩问题库（附回答思路）": appendix/appE-qa-bank.md
+      - "附录 F　统计方法速查：什么情况用什么": appendix/appF-stats-cheatsheet.md
   - 工具情报: tools/index.md
   - 案例研究：把论文讲成闭环:
       - 导读: case-study/index.md
