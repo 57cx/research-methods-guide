@@ -1,0 +1,301 @@
+% Rewritten submission-grade version of han's draft (case study for research-methods-guide)
+% Target: IEEE Robotics and Automation Letters (RA-L), double-anonymous review, <= 8 pages incl. references.
+% Compile: pdflatex main && bibtex main && pdflatex main && pdflatex main
+% HARD RULE: every number below is copied from the original draft. Anything the draft does not
+% support is marked with \todoexp{}, \todocheck{} or \todocite{} (rendered in red/orange).
+\documentclass[letterpaper,journal,10pt]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{CJKutf8}
+\usepackage{graphicx,booktabs,multirow,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+
+% ---------- placeholder macros (must all be resolved before submission) ----------
+\newcommand{\todoexp}[1]{{\color{red}【待补实验：#1】}}
+\newcommand{\todocheck}[1]{{\color{orange!85!black}【待核实：#1】}}
+\newcommand{\todocite}[1]{{\color{red}【待补引用：#1】}}
+\newcommand{\ours}{DiffRisk-Grasp}
+\newcommand{\rcons}{r_{\mathrm{cons}}}
+\newcommand{\pex}{p_{\mathrm{exist}}}
+\newcommand{\Pcol}{P_{\mathrm{col}}}
+
+\begin{document}
+\begin{CJK}{UTF8}{gbsn}
+\title{Beyond the Closing Region: Uncertainty-Aware\\ Gripper-Shell Collision Risk for 6-DoF Grasping\\ under Degraded Depth}
+\author{Anonymous Submission}
+\markboth{IEEE Robotics and Automation Letters. Preprint Version. Submitted for review}{Anonymous: Uncertainty-Aware Gripper-Shell Collision Risk}
+\maketitle
+
+\begin{abstract}
+Single-view 6-DoF grasp detectors trained on clean structured-light depth degrade sharply when depth is corrupted, as happens with transparent objects or time-of-flight sensors. We ask where these failures come from. Analyzing 40,000 grasp proposals of a state-of-the-art detector on unseen real transparent scenes, we find that 94\% of colliding grasps involve the outer gripper fingers---a region the grasp head never inspects and that a post-hoc collision filter can only check against the very depth that is missing. Motivated by this finding, we propose DiffRisk-Grasp, which estimates the collision probability of the whole gripper body inside the grasp decoder. A depth--prior consistency signal turns unreliable depth into per-voxel spatial uncertainty, and a voxel-normalized Gaussian shell field converts it into closed-form collision probabilities for every in-plane rotation, so that uncertain obstacles grow rather than vanish. These probabilities refine rotation selection and grasp scores, and are supervised by an expected-collision loss that requires no extra labels. Trained only on opaque GraspNet-1Billion scenes, DiffRisk-Grasp lowers collisions on transparent objects in unseen real TransCG scenes from 51\% to 31\% under the same collision filter as the baseline, and improves cross-sensor average precision without degrading the clean sensor. \todoexp{E1 真机结果一句话}
+\end{abstract}
+
+\begin{IEEEkeywords}
+Grasping, perception for grasping and manipulation, deep learning in grasping and manipulation, collision avoidance, RGB-D perception.
+\end{IEEEkeywords}
+
+% =====================================================================
+\section{Introduction}
+\IEEEPARstart{S}{ingle-view} 6-DoF grasp detectors have become the default perception module for picking in clutter~\cite{fang2020graspnet,wang2021gsnet,sundermeyer2021contact,chen2023hggd,fang2023anygrasp,wu2024economic}. They are trained and benchmarked largely on clean structured-light depth, but the depth a robot actually sees is often worse: transparent objects return holes or pass-through points~\cite{sajjan2020cleargrasp,fang2022transcg}, and time-of-flight sensors add flying pixels and range-dependent noise~\cite{nguyen2012kinectnoise}. The cost is large. In our evaluation, the official EconomicGrasp~\cite{wu2024economic} model drops from 48.50\% to 35.06\% AP when the same weights are run on Azure Kinect instead of RealSense, and on unseen real transparent scenes from TransCG~\cite{fang2022transcg} more than half of its grasps on transparent objects collide (55.78\%).
+
+\emph{Where do these failures come from?} We answer this question directly by attributing every collision of 40,000 unfiltered proposals on real transparent scenes to the gripper part that causes it (Sec.~\ref{sec:anatomy}). The answer is strikingly concentrated: 94.43\% of colliding grasps involve the outer fingers (96.60\% on transparent objects), whereas the palm and the approach corridor are involved in only 6.45\% and 10.70\%. This points to a structural blind spot. Modern detectors score a grasp from features of the \emph{closing region} between the fingers, and leave the rest of the gripper body to a deterministic post-hoc collision filter that checks the observed point cloud. When the obstacle is exactly the part of the scene the sensor failed to measure, the filter cannot see it either. \todoexp{E6 几何基线：手指体积占比/随机扰动抓取的部件占比，证明 94\% 不只是几何必然}
+
+Two lines of work address parts of this problem but not the combination. Depth completion~\cite{sajjan2020cleargrasp,fang2022transcg,dai2022dreds} and multi-view reconstruction~\cite{kerr2022evonerf,dai2023graspnerf,liu2024rgbgrasp} \emph{replace} unreliable depth with an estimate, but pass a single deterministic geometry downstream, so the detector cannot tell measured surfaces from guessed ones. Differentiable collision and grasp-planning methods~\cite{weng2023ngdf,xu2024dipgrasp,son2025neuralsvcd} reason about the gripper body, but assume clean, certain geometry.
+
+Our key idea is to treat gripper-body collision as a probabilistic geometric quantity computed \emph{inside} the detector, with the uncertainty of each observed surface element made explicit. Two principles follow. First, uncertainty should \emph{dilate} obstacles, not erase them: down-weighting unreliable points, a common heuristic, makes exactly the dangerous obstacles disappear. Second, risk should count \emph{surface}, not points, so that it does not depend on sampling density or camera range. We realize these principles in \ours{}: a depth--prior consistency signal estimates where depth is unreliable; each occupied voxel becomes a Gaussian whose spread grows with unreliability; and closed-form box probabilities combined by a noisy-OR give the collision probability of each gripper part for every in-plane rotation. These probabilities refine rotation and score predictions and are trained with an expected-collision loss that needs no labels beyond those of GraspNet-1Billion~\cite{fang2020graspnet}.
+
+Our contributions are:
+\begin{itemize}
+\item \textbf{A diagnosis} of where a state-of-the-art detector fails under degraded depth: collisions on real transparent scenes are dominated by the outer fingers, which current grasp heads do not inspect (Sec.~\ref{sec:anatomy}).
+\item \textbf{An uncertainty-aware gripper-shell risk field} that is density- and range-invariant by construction, dilates uncertain obstacles, runs in 4.62\,ms, and drives rotation selection and score calibration through a label-free expected-collision loss with 745 additional parameters (Sec.~\ref{sec:method}).
+\item \textbf{A controlled evaluation} that separates the effect of the network from that of the collision filter and of multi-sensor training data: zero-shot real transparent scenes, cross-sensor GraspNet-1Billion with data- and parameter-matched baselines, operator-level tests, ablations, \todoexp{E1 真机闭环抓取}, and released code \todocheck{代码开源链接（匿名）}.
+\end{itemize}
+
+% =====================================================================
+\section{Related Work}
+\textbf{6-DoF grasp detection.} Learned detectors predict dense grasp poses from a single point cloud or depth image~\cite{fang2020graspnet,wang2021gsnet,sundermeyer2021contact,chen2023hggd,fang2023anygrasp,wu2024economic}, or from a fused volume~\cite{breyer2020vgn}. EconomicGrasp~\cite{wu2024economic} predicts graspness and approach directions on sparse MinkowskiUNet features~\cite{choy2019minkowski}, groups points in a cylinder around each seed, and predicts rotation, depth, width and score with an interactive grasp head. Training labels in GraspNet-1Billion are collision-checked against the ground-truth scene, so these models learn collision avoidance only implicitly, on clean geometry; at test time a model-free collision detector (MFCD) on the observed cloud removes colliding proposals. Neither mechanism accounts for whether the observed geometry can be trusted.
+
+\textbf{Transparent objects and degraded depth.} ClearGrasp~\cite{sajjan2020cleargrasp}, TransCG~\cite{fang2022transcg} and DREDS~\cite{dai2022dreds} restore depth with networks trained on transparent or simulated data; ASGrasp~\cite{shi2024asgrasp} reconstructs transparent objects from active-stereo IR images; Evo-NeRF~\cite{kerr2022evonerf}, GraspNeRF~\cite{dai2023graspnerf} and RGBGrasp~\cite{liu2024rgbgrasp} use multiple views. We are complementary: we use a single view, no transparent training data, and keep raw measurements where they are consistent, propagating the remaining uncertainty into grasp generation instead of committing to one completed depth. A depth-completion front-end could be combined with our risk field. \todoexp{E2 深度补全基线：TransCG 的 DFNet / DREDS 的 SwinDRNet + EconomicGrasp}
+
+\textbf{Collision reasoning for grasping.} Neural grasp distance fields~\cite{weng2023ngdf}, parallel differentiable grasp planning~\cite{xu2024dipgrasp} and neural swept-volume collision detection~\cite{son2025neuralsvcd} make collision differentiable, but assume known meshes or clean point clouds. Classical depth noise models~\cite{nguyen2012kinectnoise} are sensor-specific; we instead estimate reliability from the image itself via a frozen monocular prior~\cite{yang2024dav2}. \todocite{不确定性感知抓取（uncertainty-aware grasping）方向 1–2 篇，需核实后补入}
+
+% =====================================================================
+\section{Problem Setup and Collision Anatomy}\label{sec:anatomy}
+\textbf{Setup.} Given an RGB image $I$, raw depth $D_{\mathrm{raw}}$ and intrinsics $K$, a detector outputs grasps $g=(c,\mathbf{a},\theta,d,w,q)$: center, approach axis, in-plane rotation, depth, width and score. As in MFCD, the parallel-jaw gripper is modeled by five axis-aligned boxes in the grasp frame: left finger, right finger, palm, approach corridor and the inner closing region (finger width 10\,mm, length 60\,mm, height 20\,mm, approach corridor 50\,mm). The detector's grasp features come from the inner region; the other four boxes form the \emph{outer shell}.
+
+\textbf{Collision anatomy.} We run the official EconomicGrasp without any post-filtering on 200 RealSense D435 frames from 10 unseen real TransCG scenes, keep the top-200 proposals per frame (40,000 in total), and test each gripper box against the ground-truth object clouds. 18,143 grasps (45.36\%) collide; on transparent objects, 13,542 of 24,222 (55.91\%). Conditioned on a collision, the outer fingers are involved in 94.43\% of cases overall and 96.60\% on transparent objects, the palm in 6.45\%/4.87\%, and the approach corridor in 10.70\%/7.63\% (Fig.~\ref{fig:anatomy}; parts can co-occur). For reference, a raw-depth MFCD filter barely changes the transparent collision rate of the same detector (55.78\% after filtering, Table~\ref{tab:transcg}) \todocheck{55.91\% 与 55.78\% 来自两个协议（top-200 计数 vs. 逐帧平均），需在同一协议下重算}, consistent with the filter being blind to missing transparent walls.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar, width=\columnwidth, height=4.3cm, bar width=9pt,
+  ymin=0, ylabel={$P(\text{part}\mid\text{collision})$ (\%)},
+  symbolic x coords={Outer fingers,Palm,Approach},
+  xtick=data, enlarge x limits=0.25,
+  legend style={at={(0.98,0.97)},anchor=north east,font=\scriptsize,draw=none},
+  nodes near coords, every node near coord/.append style={font=\tiny, rotate=90, anchor=west}, ymax=125,
+  ylabel style={font=\footnotesize}, tick label style={font=\footnotesize}]
+\addplot[fill=gray!60] coordinates {(Outer fingers,94.43) (Palm,6.45) (Approach,10.70)};
+\addplot[fill=blue!55] coordinates {(Outer fingers,96.60) (Palm,4.87) (Approach,7.63)};
+\legend{All objects, Transparent objects}
+\end{axis}
+\end{tikzpicture}
+\caption{Collision anatomy of official EconomicGrasp (no post-filter) on 40,000 top-200 proposals from 200 real TransCG D435 frames (10 scenes). Almost every colliding grasp involves the outer fingers, a region the grasp head does not inspect. \todoexp{E6 增加“几何基线”柱：按部件体积/随机扰动抓取得到的期望占比}}
+\label{fig:anatomy}
+\end{figure}
+
+This finding fixes the design goal: the detector itself must estimate how likely the \emph{outer shell} is to hit something, and it must do so on geometry whose reliability varies across the image.
+
+% =====================================================================
+\section{Method}\label{sec:method}
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[node distance=4mm and 5mm, font=\footnotesize,
+  blk/.style={draw, rounded corners=2pt, align=center, minimum height=9mm, inner sep=3pt, fill=#1},
+  blk/.default=white, arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[blk=gray!15] (in) {RGB $I$\\ raw depth $D_{\mathrm{raw}}$};
+\node[blk=orange!15, right=of in] (prior) {Frozen monocular prior\\ + robust affine fit};
+\node[blk=orange!25, right=of prior] (cons) {Consistency $\rcons$\\ + boundary-anchored\\ lifting $D_{\mathrm{lift}}$ (A)};
+\node[blk=blue!10, right=of cons] (enc) {Sparse-voxel encoder\\ with reliability inputs\\ (EconomicGrasp backbone)};
+\node[blk=red!15, below=7mm of cons] (field) {Gripper-shell risk field (B)\\ voxel Gaussians $(\pex,\sigma_v)$\\ $\to \Pcol$ for 5 parts $\times$ $K$ rotations};
+\node[blk=blue!20, right=of field] (dec) {Risk-driven decoding (C)\\ rotation logits, score logits\\ $\mathcal{L}_{\mathrm{risk}}$};
+\node[blk=green!15, right=of dec] (gate) {Dual-field\\ collision gate (D)};
+\node[blk=gray!15, right=of gate] (out) {Grasps};
+\draw[arr] (in) -- (prior); \draw[arr] (prior) -- (cons); \draw[arr] (cons) -- (enc);
+\draw[arr] (cons) -- (field); \draw[arr] (enc.south) |- (dec.north);
+\draw[arr] (field) -- (dec); \draw[arr] (dec) -- (gate); \draw[arr] (gate) -- (out);
+\end{tikzpicture}
+\caption{Overview of \ours{}. (A) estimates where raw depth is unreliable and fills holes; (B), the core of the method, turns every occupied voxel into a Gaussian whose spread grows with unreliability and computes closed-form collision probabilities of the gripper shell; (C) uses them to choose the in-plane rotation and calibrate the score; (D) is an optional inference-time filter that checks both the raw and the lifted cloud from (A). \todocheck{正式投稿时建议换成带真实点云/透明杯示意的彩色流程图}}
+\label{fig:overview}
+\end{figure*}
+
+Fig.~\ref{fig:overview} gives an overview. We build on EconomicGrasp~\cite{wu2024economic} and change three things: what the network knows about depth reliability (A), what it knows about the gripper body (B, C), and how proposals are filtered (D).
+
+\subsection{Where is depth unreliable? Depth--prior consistency}
+A frozen Depth-Anything-V2-Small~\cite{yang2024dav2} predicts relative inverse depth $\tilde{s}$ and a 32-D shape feature map. On valid pixels $\Omega_{\mathrm{val}}=\{p: D_{\mathrm{raw}}(p)>0\}$ we fit a global affine alignment with Cauchy-weighted iteratively reweighted least squares, $D_{\mathrm{align}}(p)=(a\tilde{s}(p)+b)^{-1}$, and define the consistency signal
+\begin{equation}
+\rcons(p)=\mathbb{I}[p\in\Omega_{\mathrm{val}}]\exp\!\Big(-\frac{|D_{\mathrm{raw}}(p)-D_{\mathrm{align}}(p)|}{\sigma_r}\Big),
+\label{eq:rcons}
+\end{equation}
+with $\sigma_r=25$\,mm.
+$\rcons$ is an ordinal reliability score, not a probability: it ranks pixels by depth error well (AUROC 0.8133 for errors above 50\,mm over 170.6M real D435 pixels; 0.7629 on transparent pixels) but is poorly calibrated (ECE 0.4591)~\cite{guo2017calibration}. We therefore use it only to set spatial uncertainty in Sec.~\ref{sec:field}. Pixels that are invalid or deviate by more than 50\,mm are filled by propagating anchor residuals $D_{\mathrm{raw}}-D_{\mathrm{align}}$ from reliable boundaries with two $\rcons$-weighted Gaussian kernels ($\sigma_n=9$\,px, $\sigma_w=27$\,px), giving lifted depth $D_{\mathrm{lift}}$ and a replacement mask $m_{\mathrm{rep}}$. On TransCG D435 this raises transparent-region depth coverage from 74.86\% to 96.06\% and reduces gross-outlier MAE by 71.2\%. Shape features, $\rcons$, $1-\rcons$, $\|\nabla\tilde{s}\|$ and $m_{\mathrm{rep}}$ are appended to each point and injected into the sparse encoder through zero-initialized residual adapters.
+
+\subsection{Gripper-shell risk field}\label{sec:field}
+\textbf{Count surface, not points.} Summing per-point risk scales with point count, which depends on sampling density and on range (pinhole density $\propto 1/z^2$). We therefore quantize the scene cloud onto a 10\,mm voxel grid (64-bit coordinate hashing with scatter-mean, $<0.5$\,ms), so that each occupied 1\,cm$^3$ surface patch contributes once, with mean position $\boldsymbol{\mu}_v$, mean reliability $\bar r_v$ and replacement ratio $\bar m_v$.
+
+\textbf{Uncertainty dilates, it does not erase.} Setting occupancy to reliability ($w_{\mathrm{occ}}=r$) makes an unreliable obstacle vanish from collision checking. Instead we separate \emph{whether} a surface exists from \emph{where} it is:
+\begin{align}
+\pex(v)&=(1-\bar m_v)\,p_{\mathrm{raw}}\nonumber\\
+&\quad+\bar m_v\big(p_{\mathrm{lift,min}}+(p_{\mathrm{lift,max}}-p_{\mathrm{lift,min}})\bar r_v\big),\label{eq:pex}\\
+\sigma_v&=(1-\bar m_v)\big(\sigma_{\mathrm{raw},0}+\sigma_{\mathrm{raw},1}(1-\bar r_v)\big)\nonumber\\
+&\quad+\bar m_v\big(\sigma_{\mathrm{lift},0}+\sigma_{\mathrm{lift},1}(1-\bar r_v)\big),\label{eq:sigma}
+\end{align}
+with $p_{\mathrm{raw}}=0.95$, $p_{\mathrm{lift}}\in[0.65,0.90]$, $\sigma_{\mathrm{raw}}\in[3,15]$\,mm and $\sigma_{\mathrm{lift}}\in[6,20]$\,mm. An unreliable raw measurement keeps a high existence probability while its Gaussian $\mathcal{N}(\boldsymbol{\mu}_v,\sigma_v^2\mathbf{I})$ spreads into neighboring gripper volumes. \todoexp{E8 超参数敏感性：$\sigma_r$、$p_{\mathrm{lift}}$、$\sigma$ 区间在独立验证集上的选择过程与敏感性曲线}
+
+\textbf{Closed-form part probabilities.} For seed $m$ with approach frame $\mathbf{R}$, we take the $K_{\mathrm{loc}}=128$ nearest voxels within a 16\,cm sphere and transform them once, $\boldsymbol{\mu}_v^{(0)}=(\boldsymbol{\mu}_v-\mathbf{c}_m)\mathbf{R}$. The in-plane rotation $\theta_k=k\pi/K$ ($K=12$, matching EconomicGrasp's rotation bins) leaves the approach coordinate unchanged and rotates only the other two, which avoids $K$ separate neighbor queries. For gripper box $\mathcal{B}_p=\prod_d[a_d,b_d]$, $p\in\{$L-finger, R-finger, palm, approach, inner$\}$,
+\begin{equation}
+P(\mathbf{x}_v\in\mathcal{B}_p)=\prod_{d\in\{x,y,z\}}\tfrac12\big[\mathrm{erf}(u^{b}_{v,d})-\mathrm{erf}(u^{a}_{v,d})\big],
+\label{eq:box}
+\end{equation}
+where $u^{b}_{v,d}=(b_d-\mu^{(k)}_{v,d})/(\sqrt2\sigma_v)$ and $u^{a}_{v,d}$ analogously, with $\boldsymbol{\mu}^{(k)}_v$ the voxel mean after rotation $\theta_k$.
+and treating voxels as independent gives a noisy-OR collision probability
+\begin{equation}
+\Pcol(m,k,p)=1-\!\!\prod_{v\in\mathcal{N}(\mathbf{c}_m)}\!\!\big(1-\pex(v)\,P(\mathbf{x}_v\in\mathcal{B}_p)\big).
+\label{eq:noisyor}
+\end{equation}
+We use the finger probability $P_{\mathrm{fin}}=1-(1-P_{\mathrm{L}})(1-P_{\mathrm{R}})$ and the outer-shell probability $P_{\mathrm{shell}}=1-\prod_{p\in\{\mathrm{L,R,palm,app}\}}(1-\Pcol(m,k,p))$. The field models the static gripper at the grasp pose, not the swept volume of the approach motion.
+
+\subsection{Risk-driven decoding and label-free supervision}
+Let $\mathbf{P}_{m,k}\in[0,1]^5$ be the part probabilities. They refine the rotation logits,
+\begin{equation}
+\begin{aligned}\tilde\ell_{\mathrm{ang}}(m,k)={}&\ell_{\mathrm{ang}}(m,k)+\psi_{\mathrm{ang}}(\mathbf{P}_{m,k})\\&-\mathrm{softplus}(\alpha_{\mathrm{ang}})\,P_{\mathrm{fin}}(m,k),\end{aligned}
+\label{eq:ang}
+\end{equation}
+where $\psi_{\mathrm{ang}}$ is a zero-initialized two-layer MLP. With $p_{\mathrm{ang}}=\mathrm{softmax}_k(\tilde\ell_{\mathrm{ang}})$ we take expectations $\bar{\mathbf{P}}_m=\sum_k p_{\mathrm{ang}}(m,k)\mathbf{P}_{m,k}$ and $\bar P_{\mathrm{shell},m}$, and refine the six score-bin logits $s\in\{0,\dots,5\}$:
+\begin{equation}
+\begin{aligned}\tilde\ell_{\mathrm{sco}}(m,s)={}&\ell_{\mathrm{sco}}(m,s)+\psi_{\mathrm{sco}}(\bar{\mathbf{P}}_m)_s\\&-\mathrm{softplus}(\alpha_{\mathrm{sco}})\,\bar P_{\mathrm{shell},m}\,\tfrac{s}{5}.\end{aligned}
+\label{eq:sco}
+\end{equation}
+The risk heads add 745 parameters. Training adds an expected-collision term to the EconomicGrasp loss $\mathcal{L}_{\mathrm{EG}}$,
+\begin{equation}
+\mathcal{L}=\mathcal{L}_{\mathrm{EG}}+\lambda_{\mathrm{ang}}\,\mathbb{E}_m[\bar P_{\mathrm{fin},m}]+\lambda_{\mathrm{sco}}\,\mathbb{E}_m[\hat q_m\,\bar P_{\mathrm{shell},m}],
+\label{eq:loss}
+\end{equation}
+with $\hat q_m=\sum_s \frac{s}{5}\,\mathrm{softmax}(\tilde\ell_{\mathrm{sco}}(m))_s$ and $\lambda_{\mathrm{ang}}=\lambda_{\mathrm{sco}}=0.15$. The first term moves probability mass toward rotations whose fingers are free; the second penalizes confident scores for grasps whose shell is likely to collide. Both are computed from the observed scene and need no additional labels.
+
+\subsection{Inference-time dual-field gate}
+MFCD on the raw cloud is blind to missing transparent walls, while MFCD on the lifted cloud inherits lifting errors. We evaluate a GPU re-implementation of MFCD (identical to the official CPU version up to 0.000 IoU difference) on both clouds and reject grasp $g$ if
+\begin{equation}
+\mathrm{IoU}_{\mathrm{raw}}(g)+w_{\mathrm{lift}}\,\mathrm{IoU}_{\mathrm{lift}}(g)>\tau,\qquad w_{\mathrm{lift}}=1.
+\label{eq:gate}
+\end{equation}
+\todocheck{初稿写 $\tau_{\mathrm{soft}}=0$；当 IoU 非负且 $\tau=0$ 时上式与“任一场有碰撞即拒绝”（DF-MFCD OR）在逻辑上等价，但两者结果不同（表 I、表 III）。必须说明实际实现中的 $\tau$（审计中用的是 0.01）和 IoU 的确切定义}
+
+\subsection{Implementation}
+The backbone is EconomicGrasp~\cite{wu2024economic} (16,043,190 parameters in total). Inside each seed's cylinder, point features are pooled by a reliability-weighted attention fused with max-pooling; the grasp head receives an additional 16-D clearance token; a contact-space RGB refinement head follows. \todoexp{E3 对这三个模块逐一消融；若贡献可忽略，建议从论文中删除以缩短方法描述} The model is fine-tuned end-to-end for 2 epochs with frozen BatchNorm statistics (stride 4, learning rates $5\times10^{-4}$, $2\times10^{-5}$, $1\times10^{-5}$) on real GraspNet-1Billion scenes 0000--0089 captured by RealSense and Kinect, with scenes 0090--0099 held out for model selection. No synthetic depth corruption and no transparent-object labels are used. \todocheck{初始化来自哪个 checkpoint？三个学习率分别对应哪些参数组？}
+
+% =====================================================================
+\section{Experiments}
+We answer four questions. \textbf{Q1}: Does reasoning about the gripper shell under uncertainty reduce collisions on real transparent objects, beyond what a better filter gives? \textbf{Q2}: Does it help across depth sensors without hurting the clean one, once training data are matched? \textbf{Q3}: Does the risk field behave as designed? \textbf{Q4}: Which components matter?
+
+\subsection{Setup}
+\textbf{Data.} GraspNet-1Billion~\cite{fang2020graspnet}: because of compute, we evaluate on nine test scenes (100, 110, \dots, 180; three per seen/similar/novel split; 2,304 frames per camera) with the official evaluation code; numbers are therefore not directly comparable to published full-test-set results. \todoexp{E5 在完整 90 个测试场景（100--189）上按官方协议复现主表，并与 GSNet、HGGD、EconomicGrasp 公布数字对齐} TransCG~\cite{fang2022transcg}: 400 real frames from 10 scenes (200 D435, 200 L515), never used for training or tuning, with ground-truth object clouds. \todocheck{这 10 个场景如何选出？是否为官方测试划分？} \todoexp{E9 扩大到 TransCG 全部测试场景}
+
+\textbf{Baselines.} (1) Official EconomicGrasp~\cite{wu2024economic} (RealSense-trained weights). (2) Fair multi-sensor EconomicGrasp, re-trained on the same RealSense+Kinect scenes as ours, which isolates the effect of training data. (3) Parameter-matched DINOv2-RGB~\cite{oquab2024dinov2}, which receives the same RGB-prior features but no reliability inputs or risk field, isolating the effect of extra image features. (4) EconomicGrasp with our dual-field MFCD (DF-MFCD*), which isolates the effect of the filter. \todoexp{E2 深度补全 + EconomicGrasp 基线；E7 EconomicGrasp + 本文门控（Soft-DF）以完整拆分“网络 vs. 过滤器”}
+
+\textbf{Metrics.} On GraspNet-1Billion we report AP (and seen/similar/novel) and the collision rate of the output grasps. On TransCG we report, per frame and then averaged: Coll, the fraction of output grasps that collide with the ground-truth cloud; TColl, the same restricted to grasps on transparent objects; and CF-All / CF-Trans, the fraction of collision-free grasps on any / on transparent objects. \todocheck{初稿未给出 CF-All、CF-Trans 的精确定义（例如 CF-All $\neq 100-$Coll），必须补全，包括 top-$K$ 的 $K$ 和“落在透明物体上”的判定}
+
+\textbf{Statistics.} Because frames within a scene are correlated, we test differences with paired two-sided Wilcoxon signed-rank tests over the 10 TransCG scenes~\cite{wilcoxon1945}; with $n=10$ the smallest attainable $p$ is 0.00195. \todoexp{E4 至少 3 个训练随机种子，报告均值 ± 标准差和场景级 bootstrap 置信区间；多重比较做 Holm 校正}
+
+\subsection{Q1: Zero-shot real transparent scenes}
+\begin{table*}[t]
+\centering
+\caption{Zero-shot results on 400 unseen real TransCG frames (10 scenes). Rows are grouped by collision filter so that each block compares networks under the same filter. All methods are trained only on opaque GraspNet-1Billion data. $p$-values: paired Wilcoxon over scenes vs.\ EconomicGrasp + DF-MFCD*. $^\dagger$\todoexp{E7 初稿未报告该格，需补跑}}
+\label{tab:transcg}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{llcccccccc}
+\toprule
+& & \multicolumn{4}{c}{RealSense D435 (200 frames)} & \multicolumn{3}{c}{L515 (200 frames)} & \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-9}
+Filter & Network & Coll$\downarrow$ & CF-All$\uparrow$ & CF-Trans$\uparrow$ & TColl$\downarrow$ & Coll$\downarrow$ & CF-Trans$\uparrow$ & TColl$\downarrow$ & FPS \\
+\midrule
+None & \ours{} & 25.29 & 70.28 & 37.93 & 36.28 & 66.62 & 3.83 & 92.92 & 10.0 \\
+\midrule
+\multirow{2}{*}{Raw MFCD} & EconomicGrasp~\cite{wu2024economic} & 39.41 & 60.53 & 25.63 & 55.78 & --$^\dagger$ & --$^\dagger$ & --$^\dagger$ & 19.2 \\
+ & \ours{} & 21.62 & 73.61 & 39.27 & 33.17 & 60.77 & 4.51 & 91.91 & 9.4 \\
+\midrule
+\multirow{2}{*}{DF-MFCD (OR)} & EconomicGrasp~\cite{wu2024economic} & 35.54 & 64.39 & 28.68 & 50.58 & 74.05 & 1.68 & 95.69 & 10.6 \\
+ & \ours{} & 20.43 & 74.69 & 39.99 & 31.33 & 59.97 & 4.68 & 91.37 & 9.0 \\
+\midrule
+\multirow{2}{*}{Soft-DF (ours)} & EconomicGrasp & \multicolumn{8}{c}{\todoexp{E7 该行缺失}} \\
+ & \ours{} & \textbf{18.95} & \textbf{76.06} & \textbf{40.67} & \textbf{29.78} & \textbf{58.80} & \textbf{4.82} & \textbf{90.84} & 9.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:transcg} groups methods by filter. \emph{Under the same filter}, replacing EconomicGrasp with \ours{} lowers transparent-object collisions from 55.78\% to 33.17\% (raw MFCD) and from 50.58\% to 31.33\% (DF-MFCD), and raises collision-free transparent grasps from 28.68\% to 39.99\% under DF-MFCD. Even with no filter at all, \ours{} collides less on transparent objects than filtered EconomicGrasp (36.28\% vs.\ 50.58\%) \todocheck{初稿未给出该项的 $p$ 值}, and yields more collision-free transparent grasps (37.93\% vs.\ 28.68\%, $p=0.00586$). The gain thus comes mainly from the network, not from filtering. With the full pipeline, overall collision drops by 16.59\,pp vs.\ the DF-MFCD baseline ($p=0.00195$, all 10 scenes), and TColl reaches 29.78\% ($p=0.00586$). Revisiting the anatomy protocol of Sec.~\ref{sec:anatomy}, \ours{} without filtering reduces colliding proposals from 45.36\% to 27.40\% overall and from 55.91\% to 33.32\% on transparent objects. \todoexp{E6 给出 \ours{} 的部件条件占比，检验下降是否主要来自外指}
+
+\textbf{L515 remains a failure case.} On the solid-state LiDAR, overall collision falls from 74.05\% to 58.80\% ($p=0.00195$), but fewer than 5\% of grasps are collision-free grasps on transparent objects (4.82\% vs.\ 1.68\%, $p=0.01367$) and TColl stays above 90\%. When transparent surfaces are almost entirely missing, there is little geometry to be uncertain about; Sec.~\ref{sec:limit} discusses this. \todoexp{E14 L515 失败分析：透明区域有效深度覆盖率、提升前后覆盖率、典型失败可视化}
+
+\subsection{Q2: Cross-sensor generalization on GraspNet-1Billion}
+\begin{table}[t]
+\centering
+\caption{GraspNet-1Billion, nine test scenes (100, 110, \dots, 180; 2,304 frames per camera), official evaluation code. Fair MS: same training data as ours. DINOv2-RGB: same extra RGB features and parameter count, without reliability inputs or risk field. Same filter (raw MFCD) unless noted. \todocheck{DINOv2-RGB 是否同样用 RS+K 数据训练？初稿未写明}}
+\label{tab:graspnet}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{RealSense} & \multicolumn{2}{c}{Azure Kinect} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & AP$\uparrow$ & Coll$\downarrow$ & AP$\uparrow$ & Coll$\downarrow$ \\
+\midrule
+EconomicGrasp (official, RS-trained) & 48.50 & 23.65 & 35.06 & 42.19 \\
+EconomicGrasp (Fair MS, RS+K) & 47.60 & 23.60 & 40.76 & 34.43 \\
+DINOv2-RGB (param.-matched) & 47.54 & 23.93 & 43.23 & 30.61 \\
+\midrule
+\ours{}, no filter & 47.64 & 27.20 & 43.53 & 35.28 \\
+\ours{}, raw MFCD & 49.26 & 22.87 & \textbf{44.88} & 30.32 \\
+\ours{}, Soft-DF & \textbf{49.76} & \textbf{20.93} & 44.87 & \textbf{29.11} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:graspnet} separates three effects that a single comparison against the official model would conflate. \emph{Training data:} simply adding Kinect scenes lifts EconomicGrasp on Kinect from 35.06\% to 40.76\% AP but costs 0.90\,pp on RealSense (48.50\%$\to$47.60\%), a mild negative transfer. \emph{Extra image features:} the parameter-matched DINOv2-RGB model reaches 43.23\% on Kinect but does not recover RealSense (47.54\%). \emph{Our components:} under the same raw MFCD, \ours{} improves over the strongest controlled baseline by 1.65\,pp on Kinect (44.88\% vs.\ 43.23\%) and by 1.72\,pp on RealSense (49.26\% vs.\ 47.54\%), and is the only multi-sensor model that exceeds the RealSense-only official model on RealSense (+0.76\,pp). Without any filter, \ours{} matches the filtered controlled baselines in AP but has a higher collision rate, so the filter remains useful on opaque scenes. Kinect frames have lower valid-depth coverage than RealSense (87.33\% vs.\ 94.04\%) and 35.7\% fewer workspace points per frame, which is where reliability-aware encoding is expected to matter most. \todocheck{初稿称 Kinect 上 Seen/Similar/Novel 分别 +7.84/+16.48/+5.96 pp，但用表中数字算不出这些值（例如 Similar：53.48$-$37.14$=$16.34），需核对后再写入} \todoexp{E4 九个场景、每个划分仅 3 个场景，差距 $<$1 pp 时必须给出种子方差}
+
+\subsection{Q3: Does the risk field behave as designed?}
+\textbf{Invariance and dilation} (controlled unit tests on identical obstacle geometry). Varying the number of sampled points over $\{512,\dots,8192\}$ changes point-summing risk by up to 0.7025 but leaves the voxel-normalized risk unchanged (spread 0.00000 at five decimals); varying camera range over $\{0.5,0.85,1.2\}$\,m gives 0.5932 vs.\ 0.00000. With a raw obstacle 6\,mm outside the outer finger, lowering its reliability from 1.0 to 0.1 makes reliability down-weighting \emph{reduce} its risk tenfold (0.0349$\to$0.0037), whereas Gaussian dilation \emph{increases} it 4.5--6.7$\times$ (0.0216$\to$0.0974--0.1437). \todoexp{E3 端到端验证两条设计原则：在完整模型中替换为“点求和”和“$w_{\mathrm{occ}}=r$ 降权”两个变体，报告 TransCG 与 GraspNet 结果}
+
+\textbf{Is $\Pcol$ informative?} Against MFCD collision labels computed on ground-truth clouds (40,000 proposals), $\Pcol$ reaches AUROC 0.6948, ECE 0.1750 and Brier score 0.2371 (transparent: 0.6444 / 0.1476 / 0.2531). It is thus a useful but imperfect predictor of collision, and far better calibrated than the raw consistency signal (ECE 0.4591). \todoexp{E12 与温度缩放等事后校准基线比较；给出可靠性图}
+
+\textbf{Gate audit.} At a threshold of 0.01 on 40,000 D435 proposals, the detection rate of true collisions (TPR) / false rejection rate (FRR) is 37.31\%/0.60\% for raw MFCD, 42.74\%/5.99\% for MFCD on the de-duplicated union of both clouds, 45.98\%/6.08\% for DF-MFCD (OR), and 53.69\%/6.29\% for the additive gate: obstacles supported by both fields count twice.
+
+\textbf{Runtime.} On an RTX A6000 ($M=1024$ seeds, $N=20{,}000$ points), the local voxel field takes 4.62\,ms for $K=12$ (4.18/4.33/5.03\,ms for $K=4/8/16$) vs.\ 39.92\,ms for a global point-scanning implementation. End-to-end inference on D435 takes 111.15\,ms (9.0\,FPS): 31.60\,ms prior, 6.56\,ms lifting, 62.26\,ms network, 10.73\,ms gate. This is about half the speed of EconomicGrasp with raw MFCD (19.2\,FPS). \todoexp{E11 与“局部球邻域 + 点求和”比较，以区分局部化与体素化各自带来的加速}
+
+\subsection{Q4: Ablations}
+\begin{table}[t]
+\centering
+\caption{Ablations on TransCG D435 (200 frames, 10 scenes). $K$ was swept on the test scenes; see text.}
+\label{tab:ablation}
+\small\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{No filter} & \multicolumn{2}{c}{Soft-DF} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Variant & Coll$\downarrow$ & TColl$\downarrow$ & CF-Trans$\uparrow$ & TColl$\downarrow$ \\
+\midrule
+\ours{} (full, $K=12$) & 25.29 & 36.28 & 40.67 & 29.78 \\
+\quad w/o $\mathcal{L}_{\mathrm{risk}}$ ($\lambda=0$) & 27.31 & 38.96 & 39.38 & 31.56 \\
+\quad w/o rotation modulation & 25.69 & 35.95 & 41.12 & 30.35 \\
+\quad $K=4$ & 25.75 & 36.24 & 40.52 & 29.98 \\
+\quad $K=8$ & 25.49 & 36.51 & 40.57 & 29.95 \\
+\quad $K=16$ & 25.30 & 36.27 & 40.65 & 29.83 \\
+\midrule
+\multicolumn{5}{p{0.9\columnwidth}}{\todoexp{E3 去掉风险场 / 去掉 $\rcons$ 输入 / 去掉提升 / 各结构模块}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Removing the expected-collision loss has the clearest effect: unfiltered collision rises by 2.02\,pp and unfiltered TColl by 2.68\,pp, and collision-free transparent grasps after gating fall by 1.29\,pp. Removing the risk term in the rotation logits gives mixed results: slightly more collisions overall (+0.40\,pp) and after gating (+0.57\,pp TColl), but slightly fewer unfiltered transparent collisions ($-$0.33\,pp) and more collision-free transparent grasps ($+$0.45\,pp). The number of rotation bins matters little between 8 and 16; we keep $K=12$ to match EconomicGrasp. Because $K$ was swept on the test scenes, these differences should be read as sensitivity, not as model selection. \todoexp{E4/E8 差异 $<$0.5 pp 的结论需要种子方差支撑；$K$ 等超参数改在验证场景上选择}
+
+\subsection{Closed-loop evaluation}
+\textbf{Simulation.} On 25 randomized Isaac Sim 5.1 pick-to-box scenes with StereoBM depth (450 trials), the reliability-aware model clears 54.0\% of objects vs.\ 38.7\% for Fair MS EconomicGrasp ($p=0.0266$ over scenes; $p=0.0077$ over objects). \todocheck{该实验使用的是哪个变体？成功判据、物体集合、每场景试验次数需写明} \todoexp{E13 加入官方 EconomicGrasp 和消融变体}
+
+\textbf{Real robot.} \todoexp{E1 AgileX PiPER + 腕部 RealSense D435i（或 D405）桌面抓取：10--15 个物体（含 $\ge$5 个透明/反光物体），3 种堆叠程度，每种方法 $\ge$100 次试验；对比 EconomicGrasp + 原始 MFCD、EconomicGrasp + DF-MFCD、本文无过滤、本文完整；指标：抓取成功率、外指碰撞次数（视频标注）、清台率；报告 Wilson 置信区间与配对检验}
+
+% =====================================================================
+\section{Limitations}\label{sec:limit}
+First, when depth on transparent surfaces is almost entirely missing, as on L515, there is little measured geometry to dilate and the method fails (TColl above 90\%); a depth-completion front-end or active sensing would be needed. Second, the field treats voxels as independent and models the static gripper at the grasp pose, not the swept approach trajectory. Third, $\rcons$ is an ordinal signal and $\Pcol$ is only moderately calibrated (AUROC 0.69), so the probabilities should not be used as absolute safety guarantees. Fourth, the extra modules halve the frame rate relative to EconomicGrasp with raw MFCD, dominated by the monocular prior and the network. Finally, the closed-loop evidence is currently limited to simulation with stereo depth. \todoexp{E1 完成后改写此条}
+
+\section{Conclusion}
+We asked where single-view 6-DoF grasp detectors fail when depth is degraded, and found that collisions on real transparent scenes are almost always caused by the outer fingers---a part of the gripper the detector never inspects and the post-hoc filter cannot see. Making that part visible to the detector, by computing gripper-shell collision probabilities under explicit depth uncertainty, reduces transparent-object collisions on unseen real scenes from 51\% to 31\% under the same filter, and improves cross-sensor accuracy once training data are matched. The remaining failure on near-total depth loss marks the boundary of this approach: uncertainty can only be reasoned about where something was measured. \todoexp{E1 真机结论}
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+\end{CJK}
+\end{document}
