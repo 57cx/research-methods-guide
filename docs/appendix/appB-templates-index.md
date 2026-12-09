@@ -23,7 +23,7 @@ tags: [附录, 模板, 清单, 脚本]
 | 实验日志模板、复现性清单 | [第 10 章](../chapters/ch10-execution-logging-reproducibility.md) |
 | 分析计划模板 | [第 11 章 11.19](../chapters/ch11-data-analysis-statistics.md) |
 | 摘要与引言的故事骨架 | [第 14 章 14.11](../chapters/ch14-storyline-and-closed-loop.md) |
-| 回复信结构与模板 | [第 15 章 15.6](../chapters/ch15-submission-and-rebuttal.md) |
+| 回复信结构与模板 | [第 15 章 15.9](../chapters/ch15-submission-and-rebuttal.md) |
 | 开题报告完整骨架（抓取方向） | [第 16 章 16.4](../chapters/ch16-thesis-proposal.md) |
 | 导师汇报一页纸 | [第 18 章 18.5](../chapters/ch18-time-and-advisor.md) |
 | 一页纸实验协议 | [第 26 章 26.7](../chapters/ch26-hardware-workflow.md) |

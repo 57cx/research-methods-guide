@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **162** 条。
+共汇总 **165** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -168,6 +168,8 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - Think. Check. Submit.：<https://thinkchecksubmit.org/>。
 - NeurIPS 2025, *Reviewer Guidelines*（Review Form）：<https://neurips.cc/Conferences/2025/ReviewerGuidelines>。
 - M. J. Black, *Novelty in Science: A guide for reviewers*：<https://perceiving-systems.blog/en/post/novelty-in-science>。
+- W. S. Noble, *Ten simple rules for writing a response to reviewers*, PLOS Computational Biology 13(10): e1005730（2017），doi:[10.1371/journal.pcbi.1005730](https://doi.org/10.1371/journal.pcbi.1005730)。
+- W. Liang 等，*Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews*，arXiv:2403.07183：<https://arxiv.org/abs/2403.07183>（依据摘要）。
 
 ## [第 16 章　开题报告：从“交材料”到“一次诚实的可行性论证”](../chapters/ch16-thesis-proposal.md)
 
@@ -187,6 +189,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - 北航自动化科学与电气工程学院，《研究生学位论文文献综述及开题报告实施细则》：<https://dept3.buaa.edu.cn/__local/2/70/8B/B63CA9E8B83EF6569F27F9CA277_E559CAB5_11A5D3.pdf>。
 - P. Winston, *How to Speak*, MIT OpenCourseWare：<https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/pages/how-to-speak/>（课程简介与视频章节索引）。
 - S. Peyton Jones, J. Launchbury, J. Hughes, *How to give a great research talk*, SIGPLAN Notices 28(11), 1993：<https://www.microsoft.com/en-us/research/academic-program/give-great-research-talk/>。
+- P. E. Bourne, *Ten Simple Rules for Making Good Oral Presentations*, PLOS Computational Biology 3(4): e77（2007），doi:[10.1371/journal.pcbi.0030077](https://doi.org/10.1371/journal.pcbi.0030077)。
 
 ## [第 18 章　时间管理与导师沟通：把研究生这几年管好](../chapters/ch18-time-and-advisor.md)
 
