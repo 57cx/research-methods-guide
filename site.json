@@ -39,7 +39,7 @@
     "chapters": 27,
     "appendices": 6,
     "tools": 248,
-    "cjk_characters": 160165
+    "cjk_characters": 168478
   },
   "tools_retrieved_at": "2026-12-09 22:54 (Asia/Tokyo, UTC+9)",
   "articles": [
@@ -231,7 +231,7 @@
     {
       "title": "第 21 章　AI 辅助文献调研：加速阅读，但每一条引用都要亲自验真",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch21-ai-for-literature/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "AI 在文献调研中的四类用法（检索入口、摘要、结构化抽取、阅读陪练）和各自风险；伪造引用的核验流程与可运行的 Crossref 核验脚本；三个提示词模板；本地/私有知识库的用法；国内外规范对“引用核实”的要求。",
       "tags": [
         "AI辅助科研",
@@ -245,7 +245,7 @@
     {
       "title": "第 22 章　AI 辅助实验、编程与数据分析：快写代码，慢信结果",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch22-ai-for-experiments-code-analysis/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "AI 编程助手的真实收益与风险（随机对照实验证据），科研代码的“测试金字塔”，真机安全红线，让 AI 参与统计分析的正确姿势（含一个小样本区间的反例演示），三个提示词模板。",
       "tags": [
         "AI辅助科研",
@@ -274,7 +274,7 @@
     {
       "title": "第 24 章　AI 辅助投稿、开题与答辩，以及全程的 AI 使用治理",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch24-ai-for-submission-defense-governance/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "投稿与审稿回复中 AI 能做什么（模拟审稿、回复信结构检查）与审稿人不能做什么（保密）；开题、答辩的“模拟评委”用法；国内外政策对披露要求的差异（NeurIPS 与国内指南对照）；一个 AI 使用记录脚本与声明草稿生成；全流程治理清单。",
       "tags": [
         "AI辅助科研",

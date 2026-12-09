@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **185** 条。
+共汇总 **191** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -231,6 +231,9 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - P. Lewis 等，*Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*，arXiv:2005.11401：<https://arxiv.org/abs/2005.11401>。
 - 《规范研究生学位论文与实践成果中人工智能工具使用指南》（2026-05-14），电子科技大学研究生院托管 PDF：<https://gr.uestc.edu.cn/attached/papers/13/202605/%E8%A7%84%E8%8C%83%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E4%B8%8E%E5%AE%9E%E8%B7%B5%E6%88%90%E6%9E%9C%E4%B8%AD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97_181418513961.pdf>（第三、五条）。
 - B. Calli 等，*Benchmarking in Manipulation Research: The YCB Object and Model Set and Benchmarking Protocols*，arXiv:1502.03143：<https://arxiv.org/abs/1502.03143>（本节只依据其摘要）。
+- Crossref, *News: Crossref and Retraction Watch*（2023-09-12），DOI：<https://doi.org/10.13003/c23rw1d9>；页面：<https://www.crossref.org/blog/news-crossref-and-retraction-watch/>。
+- H.-S. Fang, C. Wang, H. Fang 等，*AnyGrasp: Robust and Efficient Grasp Perception in Spatial and Temporal Domains*，arXiv:2212.08333：<https://arxiv.org/abs/2212.08333>（主张取自摘要）。
+- A. Asai, J. He, R. Shao 等，*OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs*，arXiv:2411.14199：<https://arxiv.org/abs/2411.14199>（内容取自摘要）。
 
 ## [第 22 章　AI 辅助实验、编程与数据分析：快写代码，慢信结果](../chapters/ch22-ai-for-experiments-code-analysis.md)
 
@@ -239,6 +242,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - H. Pearce 等，*Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions*，arXiv:2108.09293：<https://arxiv.org/abs/2108.09293>（内容取自摘要）。
 - J. Liang 等，*Code as Policies: Language Model Programs for Embodied Control*，arXiv:2209.07753：<https://arxiv.org/abs/2209.07753>（内容取自摘要）。
 - G. Wilson 等，*Best Practices for Scientific Computing*，PLOS Biology 12(1): e1001745（2014），doi:[10.1371/journal.pbio.1001745](https://doi.org/10.1371/journal.pbio.1001745)。
+- J. Spracklen, R. Wijewickrama, A. H. M. N. Sakib, A. Maiti, B. Viswanath, M. Jadliwala, *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs*，arXiv:2406.10279：<https://arxiv.org/abs/2406.10279>（内容取自摘要）。
 
 ## [第 23 章　AI 辅助写作、翻译与绘图：润色可以，思想不能外包](../chapters/ch23-ai-for-writing-and-figures.md)
 
@@ -258,6 +262,8 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - Springer Nature / Nature Portfolio, *Artificial Intelligence (editorial policies)*：<https://www.nature.com/nature-portfolio/editorial-policies/ai>（取自 2026-12-09 页面；政策会更新）。
 - 《规范研究生学位论文与实践成果中人工智能工具使用指南》（2026-05-14），电子科技大学研究生院托管 PDF：<https://gr.uestc.edu.cn/attached/papers/13/202605/%E8%A7%84%E8%8C%83%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E4%B8%8E%E5%AE%9E%E8%B7%B5%E6%88%90%E6%9E%9C%E4%B8%AD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97_181418513961.pdf>（第三、四、七、八条）。
 - W. Liang 等，*Can large language models provide useful feedback on research papers? A large-scale empirical analysis*，arXiv:2310.01783：<https://arxiv.org/abs/2310.01783>（依据摘要）。
+- Z. Lin, *Hidden Prompts in Manuscripts Exploit AI-Assisted Peer Review*，arXiv:2507.06185：<https://arxiv.org/abs/2507.06185>（内容取自摘要）。
+- 《中华人民共和国个人信息保护法》（2021 年 8 月 20 日通过，2021 年 11 月 1 日起施行），民政部网站转载中国人大网全文：<https://www.mca.gov.cn/zt/n2887/n2890/c1662004999980001371/content.html>；另见法制日报转载人民日报全文：<http://www.legaldaily.com.cn/government/content/2021-08/23/content_8586559.html>（第六、二十五、二十八条。说明：这两个页面我在本机直接抓取时均失败，条文内容是通过搜索引擎索引的这两个页面的正文核对的）。
 
 ## [第 26 章　真机与仿真实战：GO2 + PiPER + RealSense 的实验工作流](../chapters/ch26-hardware-workflow.md)
 
