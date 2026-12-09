@@ -13,10 +13,10 @@ tags: [附录, 模板, 清单, 脚本]
 
 | 用途 | 位置 |
 |---|---|
-| 好问题的 5 项检查清单 | [第 2 章 2.2](../chapters/ch02-good-problems-and-taste.md) |
-| AI 使用声明模板 | [第 4 章 4.9](../chapters/ch04-integrity-and-norms.md) |
-| 一个季度（12 周）的节奏模板 | [第 5 章 5.10](../chapters/ch05-mindset-and-rhythm.md) |
-| 失败案例复盘模板 | [第 5 章 5.12](../chapters/ch05-mindset-and-rhythm.md) |
+| 好问题的 5 项检查清单 | [第 2 章 2.3](../chapters/ch02-good-problems-and-taste.md) |
+| AI 使用声明模板 | [第 4 章 4.12](../chapters/ch04-integrity-and-norms.md) |
+| 一个季度（12 周）的节奏模板 | [第 5 章 5.14](../chapters/ch05-mindset-and-rhythm.md) |
+| 失败案例复盘模板 | [第 5 章 5.17](../chapters/ch05-mindset-and-rhythm.md) |
 | 选题备忘录（与导师讨论） | [第 6 章](../chapters/ch06-choosing-and-narrowing-topics.md) |
 | 问题—假设—指标卡 | [第 8 章 8.15](../chapters/ch08-questions-hypotheses-metrics.md) |
 | 实验设计文档骨架 | [第 9 章 9.16](../chapters/ch09-experiment-design.md) |

@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **199** 条。
+共汇总 **207** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -16,12 +16,16 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - H. Kress-Gazit 等，*Robot Learning as an Empirical Science: Best Practices for Policy Evaluation*，arXiv:2409.09491：<https://arxiv.org/abs/2409.09491>。
 - J. Schulman, *An Opinionated Guide to ML Research*：<http://joschu.net/blog/opinionated-guide-ml-research.html>。关于“目标驱动研究要限制在通用解法里”见该文 “Restrict Yourself to General Solutions” 一节。
 - 《中华人民共和国学位法》（2024 年 4 月 26 日通过，2025 年 1 月 1 日起施行），中国政府网：<https://www.gov.cn/yaowen/liebiao/202404/content_6947841.htm>（硕士要求见第二十条，博士见第二十一条，学位授予标准由单位依第二十二条制定）。
+- R. P. Feynman, *Cargo Cult Science*（1974 年加州理工毕业典礼演讲）：<https://calteches.library.caltech.edu/51/2/CargoCult.htm>（“The first principle is that you must not fool yourself”；Young 的老鼠实验与密立根油滴实验后续测量的段落）。
+- D. E. Stokes, *Pasteur’s Quadrant: Basic Science and Technological Innovation*, Brookings Institution Press, 1997；出版社页面：<https://www.brookings.edu/books/pasteurs-quadrant/>（本文对该书论证的概括取自出版社介绍）。
+- Open Science Collaboration, *Estimating the reproducibility of psychological science*, Science 349(6251): aac4716 (2015)，DOI：<https://doi.org/10.1126/science.aac4716>（数字取自作者存档版摘要：<https://discovery.dundee.ac.uk/ws/files/7385883/RPP_SCIENCE_2015.pdf>）。
 
 ## [第 2 章　好问题与研究品味](../chapters/ch02-good-problems-and-taste.md)
 
 - John Schulman, *An Opinionated Guide to ML Research*：<http://joschu.net/blog/opinionated-guide-ml-research.html>（“Honing Your Taste”“Idea-Driven vs Goal-Driven Research”“Aim High”“Keep a Notebook”各节）。
 - R. W. Hamming, *You and Your Research*：<https://www.cs.virginia.edu/~robins/YouAndYourResearch.html>（重要问题与攻击路径、10–20 个问题、开门工作等段落）。
 - C. Si, D. Yang, T. Hashimoto, *Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers*，arXiv:2409.04109：<https://arxiv.org/abs/2409.04109>。
+- C. Olah, *Research Taste Exercises*（2021-01-09，作者自述为“rough note”）：<https://colah.github.io/notes/taste/>。
 
 ## [第 3 章　批判性阅读与科研思维](../chapters/ch03-critical-reading-and-thinking.md)
 
@@ -33,6 +37,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - J. Dodge 等，*Show Your Work: Improved Reporting of Experimental Results*，arXiv:1909.03004：<https://arxiv.org/abs/1909.03004>。
 - Z. C. Lipton, J. Steinhardt, *Troubling Trends in Machine Learning Scholarship*，arXiv:1807.03341：<https://arxiv.org/abs/1807.03341>。
 - J. Steinhardt, *Research as a Stochastic Decision Process*：<https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html>。
+- R. Geirhos 等，*Shortcut learning in deep neural networks*, Nature Machine Intelligence 2(11): 665–673 (2020)，DOI：<https://doi.org/10.1038/s42256-020-00257-z>；预印本 arXiv:2004.07780：<https://arxiv.org/abs/2004.07780>（内容取自摘要）。
 
 ## [第 4 章　科研诚信与学术规范（含 AI 使用边界）](../chapters/ch04-integrity-and-norms.md)
 
@@ -49,6 +54,8 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - *NeurIPS 2025 Policy on the Use of Large Language Models*：<https://neurips.cc/Conferences/2025/LLM>。
 - W. Liang 等，*GPT detectors are biased against non-native English writers*，arXiv:2304.02819：<https://arxiv.org/abs/2304.02819>（发表于 Patterns 2023：<https://doi.org/10.1016/j.patter.2023.100779>）。
 - 《生成式人工智能服务管理暂行办法》，中国政府网：<https://www.gov.cn/zhengce/zhengceku/202307/content_6891752.htm>。
+- N. L. Kerr, *HARKing: Hypothesizing After the Results are Known*, Personality and Social Psychology Review 2(3): 196–217 (1998)，DOI：<https://doi.org/10.1207/s15327957pspr0203_4>（内容取自摘要）。
+- M. Rossner, K. M. Yamada, *What’s in a picture? The temptation of image manipulation*, Journal of Cell Biology 166(1): 11–15 (2004)，DOI：<https://doi.org/10.1083/jcb.200406019>；全文：<https://pmc.ncbi.nlm.nih.gov/articles/PMC2172141/>。
 
 ## [第 5 章　科研心态与节奏：失败、动力、止损与长期主义](../chapters/ch05-mindset-and-rhythm.md)
 
@@ -58,6 +65,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - J. Steinhardt, *Research as a Stochastic Decision Process*：<https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html>。
 - A. Karpathy, *A Survival Guide to a PhD*（2016-09-07）：<https://karpathy.github.io/2016/09/07/phd/>（“Be ambitious: the sublinear scaling of hardness”“cockroach papers”等）。
 - T. M. Evans 等，*Evidence for a mental health crisis in graduate education*, Nature Biotechnology 36, 282–284 (2018)：<https://www.nature.com/articles/nbt.4089>（我仅读到页面摘要，未核对正文数据）。
+- P. R. Clance, S. A. Imes, *The imposter phenomenon in high achieving women: Dynamics and therapeutic intervention*, Psychotherapy: Theory, Research & Practice 15(3): 241–247 (1978)，DOI：<https://doi.org/10.1037/h0086006>（仅核对了题录信息）。
 
 ## [第 6 章　选题与缩题：从“方向”到“能在一年内做完的问题”](../chapters/ch06-choosing-and-narrowing-topics.md)
 
