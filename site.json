@@ -39,7 +39,7 @@
     "chapters": 27,
     "appendices": 6,
     "tools": 248,
-    "cjk_characters": 210653
+    "cjk_characters": 216929
   },
   "tools_retrieved_at": "2026-12-09 22:54 (Asia/Tokyo, UTC+9)",
   "articles": [
@@ -107,7 +107,7 @@
     {
       "title": "第 13 章　论文写作：先有骨架，再长肉，最后修剪",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch13-paper-writing/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "写作不是“实验做完后的整理”，而是思考的一部分。本章讲写作流程（大纲→图→初稿→逆向大纲→修改）、各部分的功能与写法（摘要、引言、相关工作、方法、实验、讨论）、段落的 C-C-C 结构、中国学生的英文写作常见问题，以及学位论文与期刊论文的区别。",
       "tags": [
         "方法全流程",
@@ -413,7 +413,7 @@
     {
       "title": "第 9 章　实验设计：让实验能回答问题，也能让你“输”",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch09-experiment-design/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "实验是为主张服务的论证。本章讲实验类型、控制变量与随机化、公平的基线对比、消融矩阵、样本量与功效（含模拟结果）、数据泄漏，以及一个把实验预算算清楚的完整示例。",
       "tags": [
         "方法全流程",
@@ -427,7 +427,7 @@
     {
       "title": "附录 A　术语表（中英对照）",
       "url": "https://57cx.github.io/research-methods-guide/appendix/appA-glossary/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "全书用到的科研方法、统计、机器人与 AI 相关术语的中英对照与一句话解释，便于阅读英文论文与写作。",
       "tags": [
         "附录",
@@ -437,7 +437,7 @@
     {
       "title": "附录 B　模板、清单与脚本索引",
       "url": "https://57cx.github.io/research-methods-guide/appendix/appB-templates-index/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "全书所有可直接套用的模板、清单、提示词与可运行脚本的索引，按用途分组并指向所在章节。",
       "tags": [
         "附录",
