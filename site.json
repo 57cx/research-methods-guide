@@ -39,7 +39,7 @@
     "chapters": 27,
     "appendices": 6,
     "tools": 248,
-    "cjk_characters": 172407
+    "cjk_characters": 176054
   },
   "tools_retrieved_at": "2026-12-09 22:54 (Asia/Tokyo, UTC+9)",
   "articles": [
@@ -121,7 +121,7 @@
     {
       "title": "第 14 章　如何讲好一篇论文：故事线与闭环",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch14-storyline-and-closed-loop/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "论文是一个论证。本章讲“问题 → 缺口 → 洞见 → 方法 → 每个主张一个证据 → 局限 → 回到问题”的闭环：主张–证据矩阵、贡献陈述、Figure 1、摘要与引言骨架、审稿人怎么读，并链接到一篇真实初稿的“诊断—重写”案例研究。",
       "tags": [
         "方法全流程",
@@ -399,7 +399,7 @@
     {
       "title": "第 8 章　研究问题、假设与指标：把“缺口”变成可以被检验的句子",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch08-questions-hypotheses-metrics/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "从文献缺口到研究问题，再到可证伪的假设和可测量的指标。用 GQM 把目标拆成指标，用 Wilson 区间决定成功率要测多少次，并写出一张“问题—假设—指标卡”。",
       "tags": [
         "方法全流程",

@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **194** 条。
+共汇总 **195** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -104,6 +104,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - J. P. Simmons, L. D. Nelson, U. Simonsohn, *False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant*, Psychological Science 22(11): 1359–1366 (2011)：<https://doi.org/10.1177/0956797611417632>（本章转述依据该文摘要）。
 - B. A. Nosek 等，*The preregistration revolution*, PNAS 115(11): 2600–2606 (2018)：<https://doi.org/10.1073/pnas.1708274114>（出版商网站对自动访问返回 403；我通过 Crossref 核对了题名、年份与作者）。
 - Center for Open Science, *Preregistration*：<https://www.cos.io/initiatives/prereg>。
+- J. Cohen, A Coefficient of Agreement for Nominal Scales, *Educational and Psychological Measurement* 20(1): 37–46, 1960. DOI：<https://doi.org/10.1177/001316446002000104>（出版信息经 Crossref 核对；kappa 的计算式是统计教材中的标准形式，本节脚本据此实现）。
 
 ## [第 9 章　实验设计：让实验能回答问题，也能让你“输”](../chapters/ch09-experiment-design.md)
 
