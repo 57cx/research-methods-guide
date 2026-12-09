@@ -37,7 +37,7 @@
     {
       "title": "第 11 章　数据分析与统计：别让“显著”替你思考",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch11-data-analysis-statistics/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "用估计代替只看 p 值：区间、效应量、配对设计、McNemar 与配对自助法、多重比较、失败模式分析，以及 ASA 对 p 值的六条原则。附带可运行的合成数据示例。",
       "tags": [
         "方法全流程",
@@ -330,7 +330,7 @@
     {
       "title": "第 6 章　选题与缩题：从“方向”到“能在一年内做完的问题”",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch06-choosing-and-narrowing-topics/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "用 Heilmeier 八问检查选题，用“五刀缩题法”把大方向切成可验证的问题，用可行性审计和打分矩阵在候选之间做取舍，并学会拿着一页纸去找导师谈。",
       "tags": [
         "方法全流程",
@@ -343,7 +343,7 @@
     {
       "title": "第 7 章　文献调研：从“读很多”到“读对、读透、读成地图”",
       "url": "https://57cx.github.io/research-methods-guide/chapters/ch07-literature-review/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "summary": "文献调研的真正目的是三件事：画地图、找缺口、拿基线与指标。本章给出检索、滚雪球、筛选、文献矩阵到缺口陈述的完整流程，并附一个用 OpenAlex 做前后向引文追踪的可运行脚本。",
       "tags": [
         "方法全流程",

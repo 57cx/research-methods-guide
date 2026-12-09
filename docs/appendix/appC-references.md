@@ -6,7 +6,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 
 # 附录 C　全书参考文献总表（按章）
 
-共汇总 **195** 条。
+共汇总 **197** 条。
 
 > 本表由 `scripts/gen_appendix.py` 从各章自动汇总，**条目以各章正文为准**。每条出处都是我打开过的页面或经 Crossref/arXiv 接口核对的；凡未能核对的，在各章里都标了「待核实」，见[附录 D](appD-to-verify.md)。
 
@@ -92,6 +92,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - Zotero 文档：<https://www.zotero.org/support/>。
 - Retraction Watch：<https://retractionwatch.com/>；撤稿数据库：<https://retractiondatabase.org/>。
 - PubPeer：<https://pubpeer.com/>。
+- GB/T 7714-2025《信息与文献　参考文献著录规则》（2025-12-02 发布，2026-07-01 实施，代替 GB/T 7714-2015），中国标准在线服务网（中国标准出版社）页面：<https://www.spc.org.cn/online/c6ce52e55ac09b9c79a20aea77cedd14.html>（说明：本机直接抓取该页面失败；发布与实施日期、替代关系是通过搜索引擎索引的该页面正文核对的，另有多所高校的通知页面给出相同信息）。
 
 ## [第 8 章　研究问题、假设与指标：把“缺口”变成可以被检验的句子](../chapters/ch08-questions-hypotheses-metrics.md)
 
@@ -135,6 +136,7 @@ summary: 把各章“参考与延伸阅读”里的条目按章汇总，方便�
 - H. Kress-Gazit 等，*Robot Learning as an Empirical Science*，arXiv:2409.09491：<https://arxiv.org/abs/2409.09491>。
 - S. Greenland 等，*Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations*，European Journal of Epidemiology 31: 337–350（2016），doi:[10.1007/s10654-016-0149-3](https://doi.org/10.1007/s10654-016-0149-3)（开放获取）。表中编号沿用原文。
 - A. Gelman, E. Loken, *The garden of forking paths: Why multiple comparisons can be a problem, even when there is no “fishing expedition” or “p-hacking” and the research hypothesis was posited ahead of time*（2013 年 11 月手稿）：<https://stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf>。
+- D. Lakens, Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses, *Social Psychological and Personality Science* 8(4): 355–362, 2017. DOI：<https://doi.org/10.1177/1948550617697177>（内容取自摘要；Crossref 登记的题名为 “Equivalence Tests”）。
 
 ## [第 12 章　科研画图：一张图一个信息，别让图说谎](../chapters/ch12-scientific-figures.md)
 
