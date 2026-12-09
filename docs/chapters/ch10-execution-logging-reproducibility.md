@@ -132,7 +132,85 @@ run.finish()
 
 第 5 章的“失败案例复盘表”和这里的日志互补：日志记**发生了什么**，复盘记**学到了什么**。
 
-## 10.8 复现性清单
+## 10.8 开跑之前：生成一张可复现的试验顺序表
+
+真机实验里最容易发生的“不知不觉的偏差”是**顺序**：先把容易的物体都跑完，或者基线跑上午、我们的方法跑下午（光照、电池、电机温度都变了）。解决办法是**在开跑之前就用固定随机种子生成顺序表**，打印出来照着做：
+
+- 物体 × 扰动水平 × 重复编号，所有组合打乱顺序；
+- **配对设计**：同一个初始条件上两种方法都跑，且方法的先后顺序也随机（抵消疲劳、预热等顺序效应）；
+- 表里预留 `done / success / fail_type / note` 列，做完一行填一行——这就是你的纸质原始记录。
+
+脚本 [`examples/make_schedule.py`](https://github.com/57cx/research-methods-guide/blob/main/examples/make_schedule.py) 做的就是这件事。我在本机运行 `python make_schedule.py sch.csv 0 3`（4 个物体 × 3 个水平 × 3 次重复 × 2 种方法 = 72 行），再用同一种子运行一次，两次输出 `cmp` 比较**完全相同**。表的前几行：
+
+```csv
+seq,cond_id,object,level,rep,method,done,success,fail_type,note
+1,mug-L0-1,mug,L0,1,baseline,,,,
+2,mug-L0-1,mug,L0,1,ours,,,,
+3,bottle-L0-2,bottle,L0,2,baseline,,,,
+4,bottle-L0-2,bottle,L0,2,ours,,,,
+```
+
+这样做的价值有三点：**随机化是真的随机化**（不是“我感觉随机”）；**别人能复现你的实验顺序**；**中途出问题时你知道做到第几行**。物体、水平、方法名换成你自己的即可。
+
+## 10.9 数据进入分析之前：先做“体检”
+
+人会犯错：忘了记某次失败、手工改了 CSV、实验中途中断。**分析脚本跑出漂亮的数字之前，先确认输入没有问题。** 脚本 [`examples/verify_run.py`](https://github.com/57cx/research-methods-guide/blob/main/examples/verify_run.py) 检查一个运行目录是否“可信”：
+
+| 检查 | 级别 | 为什么 |
+|---|---|---|
+| `meta.json` 字段齐全 | ERROR | 缺了就无法追溯 |
+| `trials.jsonl` 每行是合法 JSON | ERROR | 手工编辑常引入格式错误 |
+| `success` 必须是布尔值 | ERROR | `"yes"`、`1`、空值会让统计悄悄出错 |
+| 失败试验必须有 `fail_type` | ERROR | 否则无法做失败模式分析 |
+| `trial_id` 连续、不重复 | ERROR | **断号 = 有试验没被记录**，极可能是“失败后重来”没存 |
+| 时间戳带时区 | ERROR | 跨天、跨设备对齐 rosbag 时需要 |
+| 有 `FINISHED` 标记 | WARN | 缺它说明运行中断 |
+| `git_dirty` 为真 | WARN | 运行时有未提交的改动 |
+
+对正常运行目录，输出是：
+
+```text
+== /tmp/runs_demo/20261209-234238_demo：2 次试验，0 个 ERROR，1 个 WARN
+  WARN  没有记录到 git 提交
+```
+
+（这里的 WARN 是因为本机沙箱没有 git 仓库，没记录到提交；在你的项目里应当为空。）我再手工“弄坏”一个目录——删掉 `FINISHED`、追加一行失败但没填原因且没带时区的记录、并让 trial_id 从 2 跳到 4——输出是：
+
+```text
+== /tmp/runs_demo/bad：3 次试验，3 个 ERROR，2 个 WARN
+  ERROR 第 3 行失败但没有 fail_type
+  ERROR 第 3 行时间戳没有时区
+  ERROR trial_id 不连续：[1, 2, 4]（可能有试验没记录——失败试验也要记）
+  WARN  没有记录到 git 提交
+  WARN  没有 FINISHED：运行可能中断，数据需谨慎使用
+```
+
+三种常见的错误全被抓到了。**建议把它加进你的分析脚本开头**，不通过就不往下跑；也可以放进 pre-commit 或 CI。
+
+## 10.10 数据的保管：备份、校验、命名
+
+原始数据是实验室里最贵的东西——它花的是真机时间。三条习惯：
+
+1. **备份**：常说的“3-2-1”是 3 份拷贝、2 种不同介质、1 份异地。对学生课题，最低要求是**至少两处**（实验室电脑 + 移动硬盘/学校云盘），并且**真的试过恢复**；
+2. **校验**：原始数据落盘后立刻 `sha256sum` 生成校验清单，放在同一目录；备份后比对一次。大文件拷贝过程中损坏并不罕见；
+3. **命名**：`日期_场景_物体_条件_序号`，不用空格和中文标点；**不改名**，因为 `trials.jsonl` 靠名字关联到视频和 rosbag。
+
+另外，**只读**：原始数据目录设为只读（`chmod -R a-w raw/`），分析一律在副本或派生目录进行。
+
+## 10.11 论文发表之后：把代码和数据打包出去
+
+论文被接收或学位论文通过之后，别人（也包括一年后的你）要想复现，需要一个**稳定的引用对象**。GitHub 仓库会被改、被删、被重命名，不够稳定。GitHub 官方文档介绍了一种做法：用数据归档工具 Zenodo 归档 GitHub 仓库，并在你每次创建新的 release 时发放一个 DOI；文档同时提醒：Zenodo 只能访问公开仓库、仓库里要带上许可证，让读者知道如何复用 [^ghcite]。
+
+打包前的清单：
+
+- [ ] 仓库里没有密码、密钥、个人信息、未获授权的第三方数据（第 4 章）；
+- [ ] README 写明**一条命令**复现主表格的数字；
+- [ ] 许可证明确（代码、数据可以不同许可）；
+- [ ] 大文件（视频、rosbag）单独放，README 里给下载链接与校验值；
+- [ ] 在论文的“代码与数据可用性”声明里写上 DOI 或稳定链接；
+- [ ] **导师、实验室和资助方对开放的要求已确认**——有些数据或代码不能公开，这时写清楚不能公开的原因与申请获取的方式，比含糊带过更好。
+
+## 10.12 复现性清单
 
 机器学习领域的会议已经把这类要求**制度化**。Pineau 等人对 NeurIPS 2019 复现性项目的报告介绍了该项目的三个组成部分，包括代码提交政策、一份复现性清单等 [^pineau]。你的论文/学位论文可以自查一份类似的清单：
 
@@ -149,7 +227,7 @@ run.finish()
 - [ ] 许可（License）明确；
 - [ ] 若使用 AI 工具，已在声明中记录（第 4 章）。
 
-## 10.9 现实一点：一个“够用”的最低方案
+## 10.13 现实一点：一个“够用”的最低方案
 
 如果你觉得上面太多，**从下面四件事开始，一周就能做到**：
 
@@ -160,7 +238,7 @@ run.finish()
 
 其余的（容器化、数据版本、自动化流水线）可以逐步添加。**可复现性是习惯，不是一次性工程。**
 
-## 10.10 本章清单
+## 10.14 本章清单
 
 - [ ] 项目有统一目录结构和命名规则；
 - [ ] 原始数据只读并备份在 ≥2 处；
@@ -168,6 +246,9 @@ run.finish()
 - [ ] 每次试验即时落盘，失败也记录；
 - [ ] 标定与硬件/软件版本被记录并与运行绑定；
 - [ ] 写实验日志，记录意外与决定；
+- [ ] 开跑前用固定种子生成试验顺序表，配对且随机；
+- [ ] 分析前用脚本“体检”：trial_id 连续、失败有原因、时间戳带时区；
+- [ ] 原始数据有校验和与至少两处备份；
 - [ ] 用复现性清单自查。
 
 ## 参考与延伸阅读
@@ -176,9 +257,10 @@ run.finish()
 [^wilson]: G. Wilson 等，*Good enough practices in scientific computing*, PLOS Computational Biology 13(6): e1005510 (2017)：<https://doi.org/10.1371/journal.pcbi.1005510>（“Box 1. Summary of practices”）。
 [^rosbag]: ROS 2 文档（Jazzy），*Recording and playing back data*：<https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Recording-And-Playing-Back-Data/Recording-And-Playing-Back-Data.html>（你的 ROS 2 发行版不同时请选择对应版本文档）。
 [^henderson-ref]: P. Henderson 等，*Deep Reinforcement Learning that Matters*，arXiv:1709.06560：<https://arxiv.org/abs/1709.06560>。
+[^ghcite]: GitHub Docs, *Referencing and citing content*：<https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content>。
 [^pineau]: J. Pineau 等，*Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program)*，arXiv:2003.12206：<https://arxiv.org/abs/2003.12206>。
 
 **延伸阅读**
 
-- 本章脚本：[`examples/run_logger.py`](https://github.com/57cx/research-methods-guide/blob/main/examples/run_logger.py)。
+- 本章脚本：[`examples/run_logger.py`](https://github.com/57cx/research-methods-guide/blob/main/examples/run_logger.py)、[`examples/make_schedule.py`](https://github.com/57cx/research-methods-guide/blob/main/examples/make_schedule.py)、[`examples/verify_run.py`](https://github.com/57cx/research-methods-guide/blob/main/examples/verify_run.py)。
 - 工具情报页里“实验管理与复现”类别：DVC、Hydra、MLflow、W&B、SwanLab、Docker 等（[工具情报](../tools/index.md)）。
