@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-09 22:40 (Asia/Tokyo, UTC+9)",
+ "retrieved_at": "2026-12-09 22:44 (Asia/Tokyo, UTC+9)",
  "source": "GitHub REST API /repos/{owner}/{repo}",
  "stages": [
   "选题",
@@ -31,7 +31,7 @@
   "机器人仿真与框架",
   "机器人感知与抓取"
  ],
- "count": 253,
+ "count": 248,
  "tools": [
   {
    "id": "semantic-scholar",
@@ -692,7 +692,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 8520,
+   "stars": 8521,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -730,22 +730,28 @@
   },
   {
    "id": "zotero-style",
-   "repo": "windingwind/zotero-style",
-   "url": null,
-   "name": "Zotero Style（茉莉花风格）",
+   "repo": "MuiseDestiny/zotero-style",
+   "url": "https://github.com/MuiseDestiny/zotero-style",
+   "name": "Zotero Style",
    "category": "文献管理与阅读",
    "stages": [
     "文献调研"
    ],
-   "purpose": "在文献列表里显示阅读进度、标签、期刊分区等，常与 Zotero 中文社区插件搭配。",
+   "purpose": "Zotero 插件：在文献列表里显示阅读进度、标签等，让大文献库更易浏览（仓库自述 Ethereal Style for Zotero）。",
    "difficulty": "入门",
    "robotics_level": "无",
    "robotics_note": "",
-   "verified": false,
-   "stars": null,
-   "pushed_at": null,
-   "maintenance": "待核实",
-   "check": "GitHub API 返回 404，未能核实"
+   "verified": true,
+   "stars": 5371,
+   "pushed_at": "2026-11-28",
+   "archived": false,
+   "maintenance": "活跃（90 天内有更新）",
+   "license": "AGPL-3.0",
+   "gh_description": "Ethereal Style for Zotero",
+   "full_name": "MuiseDestiny/zotero-style",
+   "language": "JavaScript",
+   "created_at": "2022-11-21",
+   "young": false
   },
   {
    "id": "zotero-reference",
@@ -821,26 +827,6 @@
    "language": "TypeScript",
    "created_at": "2020-06-16",
    "young": false
-  },
-  {
-   "id": "zotero-updateifsstatus",
-   "repo": "redleafnew/zotero-updateifsstatus",
-   "url": null,
-   "name": "Zotero Update IF/分区",
-   "category": "文献管理与阅读",
-   "stages": [
-    "文献调研",
-    "投稿与审稿"
-   ],
-   "purpose": "自动更新期刊影响因子和中科院分区等字段，帮助投稿选刊。",
-   "difficulty": "入门",
-   "robotics_level": "无",
-   "robotics_note": "",
-   "verified": false,
-   "stars": null,
-   "pushed_at": null,
-   "maintenance": "待核实",
-   "check": "GitHub API 返回 404，未能核实"
   },
   {
    "id": "chinese-gbt7714-csl",
@@ -982,7 +968,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 47616,
+   "stars": 47617,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -1449,31 +1435,6 @@
    "young": false
   },
   {
-   "id": "open-deep-research",
-   "repo": "langchain-ai/open_deep_research",
-   "url": "https://github.com/langchain-ai/open_deep_research",
-   "name": "Open Deep Research",
-   "category": "AI 研究助手与代理",
-   "stages": [
-    "文献调研"
-   ],
-   "purpose": "LangChain 的开源深度调研代理，可换模型与检索源。",
-   "difficulty": "中等",
-   "robotics_level": "无",
-   "robotics_note": "",
-   "verified": true,
-   "stars": 12677,
-   "pushed_at": "2026-08-11",
-   "archived": true,
-   "maintenance": "已归档（只读）",
-   "license": "MIT",
-   "gh_description": null,
-   "full_name": "langchain-ai/open_deep_research",
-   "language": "Python",
-   "created_at": "2024-11-20",
-   "young": false
-  },
-  {
    "id": "gpt-academic",
    "repo": "binary-husky/gpt_academic",
    "url": "https://github.com/binary-husky/gpt_academic",
@@ -1564,7 +1525,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 160609,
+   "stars": 160610,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -1589,7 +1550,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 189712,
+   "stars": 189711,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -1816,7 +1777,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 206188,
+   "stars": 206189,
    "pushed_at": "2026-12-05",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -1867,7 +1828,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 60072,
+   "stars": 60073,
    "pushed_at": "2026-12-07",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -1967,7 +1928,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 335287,
+   "stars": 335289,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -2286,25 +2247,6 @@
    "young": false
   },
   {
-   "id": "awesome-chatgpt-prompts-zh",
-   "repo": "PlexPt/awesome-chatgpt-prompts-zh",
-   "url": null,
-   "name": "awesome-chatgpt-prompts-zh",
-   "category": "提示词库与指南",
-   "stages": [
-    "通用与效率"
-   ],
-   "purpose": "中文提示词库。",
-   "difficulty": "入门",
-   "robotics_level": "无",
-   "robotics_note": "",
-   "verified": false,
-   "stars": null,
-   "pushed_at": null,
-   "maintenance": "待核实",
-   "check": "GitHub API 返回 404，未能核实"
-  },
-  {
    "id": "langgpt",
    "repo": "EmbraceAGI/LangGPT",
    "url": "https://github.com/langgptai/LangGPT",
@@ -2405,31 +2347,6 @@
    "young": false
   },
   {
-   "id": "prompt-eng-for-developers",
-   "repo": "datawhalechina/prompt-engineering-for-developers",
-   "url": "https://github.com/datawhalechina/llm-cookbook",
-   "name": "面向开发者的提示工程（Datawhale）",
-   "category": "提示词库与指南",
-   "stages": [
-    "通用与效率"
-   ],
-   "purpose": "吴恩达《ChatGPT Prompt Engineering for Developers》课程中文版笔记与代码。",
-   "difficulty": "入门",
-   "robotics_level": "无",
-   "robotics_note": "",
-   "verified": true,
-   "stars": 24994,
-   "pushed_at": "2026-12-07",
-   "archived": false,
-   "maintenance": "活跃（90 天内有更新）",
-   "license": null,
-   "gh_description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
-   "full_name": "datawhalechina/llm-cookbook",
-   "language": "Jupyter Notebook",
-   "created_at": "2023-04-28",
-   "young": false
-  },
-  {
    "id": "llm-cookbook",
    "repo": "datawhalechina/llm-cookbook",
    "url": "https://github.com/datawhalechina/llm-cookbook",
@@ -2438,7 +2355,7 @@
    "stages": [
     "通用与效率"
    ],
-   "purpose": "面向开发者的大模型手册（吴恩达课程中文版合集）。",
+   "purpose": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版（仓库自述）。",
    "difficulty": "入门",
    "robotics_level": "无",
    "robotics_note": "",
@@ -2569,7 +2486,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 137744,
+   "stars": 137745,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -2706,31 +2623,6 @@
    "young": false
   },
   {
-   "id": "roo-code",
-   "repo": "RooCodeInc/Roo-Code",
-   "url": "https://github.com/RooCodeInc/Roo-Code",
-   "name": "Roo Code",
-   "category": "AI 编程助手",
-   "stages": [
-    "实验设计与执行"
-   ],
-   "purpose": "VS Code 编码智能体插件（Cline 分支）。",
-   "difficulty": "中等",
-   "robotics_level": "无",
-   "robotics_note": "",
-   "verified": true,
-   "stars": 24227,
-   "pushed_at": "2026-05-16",
-   "archived": true,
-   "maintenance": "已归档（只读）",
-   "license": "Apache-2.0",
-   "gh_description": "Roo Code gives you a whole dev team of AI agents in your code editor.",
-   "full_name": "RooCodeInc/Roo-Code",
-   "language": "TypeScript",
-   "created_at": "2024-10-31",
-   "young": false
-  },
-  {
    "id": "goose",
    "repo": "block/goose",
    "url": "https://github.com/aaif-goose/goose",
@@ -2744,7 +2636,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 57477,
+   "stars": 57478,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -3284,8 +3176,8 @@
   },
   {
    "id": "reprozip",
-   "repo": "ReproZip/reprozip",
-   "url": null,
+   "repo": "VIDA-NYU/reprozip",
+   "url": "https://github.com/VIDA-NYU/reprozip",
    "name": "ReproZip",
    "category": "实验管理与复现",
    "stages": [
@@ -3295,11 +3187,17 @@
    "difficulty": "较高",
    "robotics_level": "无",
    "robotics_note": "",
-   "verified": false,
-   "stars": null,
-   "pushed_at": null,
-   "maintenance": "待核实",
-   "check": "GitHub API 返回 404，未能核实"
+   "verified": true,
+   "stars": 364,
+   "pushed_at": "2026-02-04",
+   "archived": false,
+   "maintenance": "维护较慢（1 年内有更新）",
+   "license": "BSD-3-Clause",
+   "gh_description": "ReproZip is a tool that simplifies the process of creating reproducible experiments from command-line executions, a frequently-used common denominator in computational science.",
+   "full_name": "VIDA-NYU/reprozip",
+   "language": "Python",
+   "created_at": "2014-05-06",
+   "young": false
   },
   {
    "id": "uv",
@@ -3660,7 +3558,7 @@
    "stages": [
     "数据分析"
    ],
-   "purpose": "强化学习评测的可靠统计：IQM、性能剖面、bootstrap 置信区间（对应 arXiv:2108.13264）。",
+   "purpose": "强化学习评测的可靠统计：IQM、性能剖面、bootstrap 置信区间（对应 arXiv:2108.13264）。仓库已归档（只读），但仍是该方法的参考实现。",
    "difficulty": "中等",
    "robotics_level": "高",
    "robotics_note": "报告多随机种子训练结果时用它而不是只报均值。",
@@ -3678,8 +3576,8 @@
   },
   {
    "id": "scikit-posthocs",
-   "repo": "scikit-posthocs/scikit-posthocs",
-   "url": null,
+   "repo": "maximtrp/scikit-posthocs",
+   "url": "https://github.com/maximtrp/scikit-posthocs",
    "name": "scikit-posthocs",
    "category": "数据分析与统计",
    "stages": [
@@ -3689,11 +3587,17 @@
    "difficulty": "中等",
    "robotics_level": "无",
    "robotics_note": "",
-   "verified": false,
-   "stars": null,
-   "pushed_at": null,
-   "maintenance": "待核实",
-   "check": "GitHub API 返回 404，未能核实"
+   "verified": true,
+   "stars": 389,
+   "pushed_at": "2026-11-20",
+   "archived": false,
+   "maintenance": "活跃（90 天内有更新）",
+   "license": "MIT",
+   "gh_description": "Multiple Pairwise Comparisons (Post Hoc) Tests in Python",
+   "full_name": "maximtrp/scikit-posthocs",
+   "language": "Python",
+   "created_at": "2017-06-22",
+   "young": false
   },
   {
    "id": "scikit-learn",
@@ -3859,7 +3763,7 @@
    "robotics_level": "无",
    "robotics_note": "",
    "verified": true,
-   "stars": 43902,
+   "stars": 43903,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -4802,22 +4706,28 @@
   },
   {
    "id": "bithesis",
-   "repo": "BIThesis/BIThesis",
-   "url": null,
+   "repo": "BITNP/BIThesis",
+   "url": "https://github.com/BITNP/BIThesis",
    "name": "BIThesis（北京理工）",
    "category": "论文与学位论文模板",
    "stages": [
     "写作与绘图"
    ],
-   "purpose": "北京理工大学论文/开题/答辩幻灯片模板集合——除了论文还提供开题与答辩材料模板，可参考其结构。",
+   "purpose": "北京理工大学非官方 LaTeX 模板集合（本科/研究生毕业设计论文等），文档与教程完善，可作为“好模板怎么组织”的参考。",
    "difficulty": "中等",
    "robotics_level": "无",
    "robotics_note": "",
-   "verified": false,
-   "stars": null,
-   "pushed_at": null,
-   "maintenance": "待核实",
-   "check": "GitHub API 返回 404，未能核实"
+   "verified": true,
+   "stars": 1209,
+   "pushed_at": "2026-10-03",
+   "archived": false,
+   "maintenance": "活跃（90 天内有更新）",
+   "license": "LPPL-1.3c",
+   "gh_description": "📖 北京理工大学非官方 LaTeX 模板集合，包含本科、研究生毕业设计模板及更多。🎉 （更多文档请访问 wiki 和 release 中的手册）",
+   "full_name": "BITNP/BIThesis",
+   "language": "TeX",
+   "created_at": "2020-01-12",
+   "young": false
   },
   {
    "id": "ucasthesis",
@@ -4929,7 +4839,7 @@
     "写作与绘图",
     "投稿与审稿"
    ],
-   "purpose": "IEEE 期刊/会议（ICRA/IROS/RA-L 等常用）的官方 LaTeX 类。具体以当年会议模板为准。",
+   "purpose": "IEEE 期刊/会议常用的 LaTeX 类（CTAN 包页面）；具体以当年会议/期刊官方模板为准。",
    "difficulty": "入门",
    "robotics_level": "高",
    "robotics_note": "机器人会议/期刊多采用 IEEE 模板。",
@@ -5154,7 +5064,7 @@
    "purpose": "Hugging Face 的机器人学习库：数据集格式、遥操作采集、ACT/Diffusion Policy 等策略训练与评测，含对 SO-100 等低成本臂的支持。",
    "difficulty": "中等",
    "robotics_level": "高",
-   "robotics_note": "可作为采集与训练模仿学习数据的规范格式参考；适配 PiPER 需自行评估工作量。",
+   "robotics_note": "README 称社区有 AgileX Piper 等的插件（2026-12-09 核对）；可作为示教数据格式与训练流程参考，具体支持程度需自行评估。",
    "verified": true,
    "stars": 29348,
    "pushed_at": "2026-12-09",
@@ -5206,7 +5116,7 @@
    "robotics_level": "高",
    "robotics_note": "快速验证抓取/接触假设，Unitree 官方也提供 MuJoCo 仿真。",
    "verified": true,
-   "stars": 18845,
+   "stars": 18846,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -5229,7 +5139,7 @@
    "purpose": "高质量机器人模型集合（含 Unitree GO2 等）。",
    "difficulty": "入门",
    "robotics_level": "高",
-   "robotics_note": "可直接取得 GO2 等模型做仿真起点（具体模型清单以仓库为准）。",
+   "robotics_note": "仓库 README 列有 unitree_go2、agilex_piper 与 realsense_d435i 模型（2026-12-09 核对），可直接作仿真起点。",
    "verified": true,
    "stars": 4539,
    "pushed_at": "2026-12-04",
@@ -5256,7 +5166,7 @@
    "robotics_level": "高",
    "robotics_note": "可评估作为 Isaac 之外的仿真选项。",
    "verified": true,
-   "stars": 30392,
+   "stars": 30393,
    "pushed_at": "2026-12-09",
    "archived": false,
    "maintenance": "活跃（90 天内有更新）",
@@ -5426,7 +5336,7 @@
    "stages": [
     "实验设计与执行"
    ],
-   "purpose": "宇树官方 RL 示例（含 Go2 等），带仿真到实机部署流程。",
+   "purpose": "宇树官方 RL 示例，README 称支持 Go2/H1/H1_2/G1，流程为 Train→Play→Sim2Sim→Sim2Real。",
    "difficulty": "中等",
    "robotics_level": "高",
    "robotics_note": "直接面向 GO2 的训练与实机部署参考。",
