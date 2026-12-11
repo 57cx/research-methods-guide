@@ -36,6 +36,8 @@ markdown_extensions:
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.tabbed:
@@ -53,6 +55,8 @@ extra_css:
 extra_javascript:
   - assets/mermaid.min.js
   - assets/tools.js
+  - assets/mathjax-config.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 nav:
   - 首页: index.md
   - 阅读指南: guide.md
@@ -101,3 +105,11 @@ nav:
       - 新故事线与大纲: case-study/outline.md
       - 改前/改后对照: case-study/comparison.md
       - 补实验清单: case-study/experiments-todo.md
+  - 选题调研实战：抓取 × 狗臂平台:
+      - 导读与一页纸结论: research-ideation/index.md
+      - 方法：这次调研用了哪些工具: research-ideation/method.md
+      - 问题 A：机械臂精细抓取: research-ideation/grasping.md
+      - 问题 B：狗臂移动操作平台: research-ideation/legged-manipulation.md
+      - 跨领域类比卡片库: research-ideation/analogy-cards.md
+      - 创新矩阵与开题组合: research-ideation/innovation-matrix.md
+      - 参考文献（已核实）: research-ideation/references.md

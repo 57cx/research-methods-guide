@@ -1,6 +1,85 @@
 {
   "articles": [
     {
+      "title": "选题调研实战：机械臂精细抓取 × 狗臂移动操作平台（导读与一页纸结论）",
+      "url": "https://57cx.github.io/research-methods-guide/research-ideation/",
+      "date": "2026-12-11",
+      "summary": "用指南里的方法论，对两个开题候选问题做完整调研：痛点、问题分析、研究现状、19 条跨领域解决思路、6 个具体方法和 3 套开题组合。",
+      "tags": [
+        "选题",
+        "开题",
+        "跨领域",
+        "四足机械臂"
+      ]
+    },
+    {
+      "title": "调研方法：把选题、文献、假设与讲故事的工具串成一条流水线",
+      "url": "https://57cx.github.io/research-methods-guide/research-ideation/method/",
+      "date": "2026-12-11",
+      "summary": "六步调研流水线，加上一套跨领域类比的五步操作规程（结构映射、关键性质核对、可迁移部分、不可迁移部分、证伪条件），以及检索日志。",
+      "tags": [
+        "方法论",
+        "跨领域类比",
+        "文献调研"
+      ]
+    },
+    {
+      "title": "问题 A：机械臂末端精细抓取：痛点、误差预算与 9 条跨领域思路",
+      "url": "https://57cx.github.io/research-methods-guide/research-ideation/grasping/",
+      "date": "2026-12-11",
+      "summary": "误差预算与失败机制树、四个被忽视的假设、七条研究线的现状与空白；借放疗边距、医学影像不确定性、连拍合成、信息价值、装配柔顺等领域提出 9 条思路和 3 个具体方法。",
+      "tags": [
+        "精细抓取",
+        "不确定性",
+        "D405",
+        "PiPER"
+      ]
+    },
+    {
+      "title": "问题 B：狗臂移动操作平台：晃动、全身协调与 10 条跨领域思路",
+      "url": "https://57cx.github.io/research-methods-guide/research-ideation/legged-manipulation/",
+      "date": "2026-12-11",
+      "summary": "扰动频谱分解、误差链、竞争假设；借心脏手术运动补偿、显微器械震颤消除、空间机器人、鸟类头部稳定、海工升沉补偿、最优反馈控制等提出 10 条思路和 3 个具体方法。",
+      "tags": [
+        "腿臂移动操作",
+        "GO2",
+        "全身协调",
+        "视觉伺服"
+      ]
+    },
+    {
+      "title": "跨领域类比卡片库：14 个可以“借脑子”的领域",
+      "url": "https://57cx.github.io/research-methods-guide/research-ideation/analogy-cards/",
+      "date": "2026-12-11",
+      "summary": "每张卡片：源领域问题、核心工具、对应到抓取或腿臂平台是什么、已核实的入门文献、迁移陷阱；附“问题结构 → 去哪个领域找”速查表。",
+      "tags": [
+        "跨领域",
+        "创新方法",
+        "卡片"
+      ]
+    },
+    {
+      "title": "创新矩阵与开题组合：19 个想法横向打分与 3 套闭环故事线",
+      "url": "https://57cx.github.io/research-methods-guide/research-ideation/innovation-matrix/",
+      "date": "2026-12-11",
+      "summary": "新颖性、可行性、风险、硬件匹配、论文潜力五维打分，Alon 两轴图，3 套开题组合（含 Heilmeier 八问、学位论文章节映射、时间表、事前验尸），以及开放问题和待核实清单。",
+      "tags": [
+        "开题",
+        "创新矩阵",
+        "故事线"
+      ]
+    },
+    {
+      "title": "选题调研实战：参考文献（已核实）",
+      "url": "https://57cx.github.io/research-methods-guide/research-ideation/references/",
+      "date": "2026-12-11",
+      "summary": "本部分引用的 112 篇文献和 5 个硬件参数页，按研究线和跨领域来源分类，逐条注明核实方式（arXiv API / Crossref / 官方网页）。",
+      "tags": [
+        "参考文献",
+        "核实"
+      ]
+    },
+    {
       "title": "工具情报：可搜索、可筛选的科研与 AI 工具清单",
       "url": "https://57cx.github.io/research-methods-guide/tools/",
       "date": "2026-12-10",
