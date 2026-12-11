@@ -113,3 +113,9 @@ nav:
       - 跨领域类比卡片库: research-ideation/analogy-cards.md
       - 创新矩阵与开题组合: research-ideation/innovation-matrix.md
       - 参考文献（已核实）: research-ideation/references.md
+  - 机器人十大选题（按你的经历）:
+      - 导读、经历画像与一页纸结论: topics-top10/index.md
+      - 选题 1–5：抓取与感知侧: topics-top10/topics-grasping.md
+      - 选题 6–10：平台与系统侧: topics-top10/topics-platform.md
+      - 对比总表与开题推荐: topics-top10/comparison.md
+      - 参考文献（已核实）: topics-top10/references.md

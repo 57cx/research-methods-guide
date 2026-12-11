@@ -38,6 +38,11 @@
       "id": "research-ideation",
       "title": "选题调研实战：抓取 × 狗臂平台",
       "path": "research-ideation/"
+    },
+    {
+      "id": "topics-top10",
+      "title": "机器人十大选题（按你的经历）",
+      "path": "topics-top10/"
     }
   ],
   "counts": {
@@ -46,10 +51,72 @@
     "tools": 248,
     "cjk_characters": 235499,
     "research_ideation_cjk_characters": 30837,
-    "research_ideation_verified_references": 112
+    "research_ideation_verified_references": 112,
+    "topics_top10_cjk_characters": 20300,
+    "topics_top10_verified_references": 72
   },
   "tools_retrieved_at": "2026-12-09 22:54 (Asia/Tokyo, UTC+9)",
   "articles": [
+    {
+      "title": "机器人十大选题：按你的经历和硬件来挑（导读、经历画像与一页纸结论）",
+      "url": "https://57cx.github.io/research-methods-guide/topics-top10/",
+      "date": "2026-12-11",
+      "summary": "围绕 GO2 EDU + PiPER + D435i/D405 和 DiffRisk-Grasp 初稿，列出 10 个机器人大选题，附经历画像（每条注明出处）、选题方法和开题 Top-3。",
+      "tags": [
+        "选题",
+        "开题",
+        "四足机械臂",
+        "十大选题"
+      ]
+    },
+    {
+      "title": "选题 1–5：晃动下抓取、深度退化、风险可控抓取、无力传感器柔顺、低成本臂模仿学习",
+      "url": "https://57cx.github.io/research-methods-guide/topics-top10/topics-grasping/",
+      "date": "2026-12-11",
+      "summary": "每题含痛点、3–6 篇已核实的 2022–2026 研究现状、与硬件的契合度、2–3 个硕士级小题、跨领域创新切入点、风险、就业价值和五维打分。",
+      "tags": [
+        "抓取",
+        "深度退化",
+        "不确定性",
+        "触觉",
+        "模仿学习"
+      ]
+    },
+    {
+      "title": "选题 6–10：标定与误差预算、机身当云台的主动感知、腿臂全身控制、大模型任务级移动操作、遥操作与数据采集",
+      "url": "https://57cx.github.io/research-methods-guide/topics-top10/topics-platform/",
+      "date": "2026-12-11",
+      "summary": "从“抓那一下”往外扩到平台与系统：误差链、主动看、腿臂协同、听懂任务、采数据；同样给出小题、创新点、风险与打分。",
+      "tags": [
+        "标定",
+        "主动感知",
+        "全身控制",
+        "VLM",
+        "遥操作"
+      ]
+    },
+    {
+      "title": "十大选题对比总表与开题推荐：加权打分、可检验假设、Top-3 与学位论文组合",
+      "url": "https://57cx.github.io/research-methods-guide/topics-top10/comparison/",
+      "date": "2026-12-11",
+      "summary": "三套权重的敏感性检查、好问题 5 项检查、十个选题的假设与证伪条件、贡献形状、Top-3 推荐、三章组合方案、半年路线、三个探针实验和待核实清单。",
+      "tags": [
+        "选题",
+        "打分矩阵",
+        "开题",
+        "路线图"
+      ]
+    },
+    {
+      "title": "机器人十大选题：参考文献（已核实）",
+      "url": "https://57cx.github.io/research-methods-guide/topics-top10/references/",
+      "date": "2026-12-11",
+      "summary": "72 条来源（arXiv 57、DOI 13、硬件官方页 2），按选题分组，arXiv API 与 Crossref 回查。",
+      "tags": [
+        "参考文献",
+        "核实"
+      ]
+    },
     {
       "title": "选题调研实战：机械臂精细抓取 × 狗臂移动操作平台（导读与一页纸结论）",
       "url": "https://57cx.github.io/research-methods-guide/research-ideation/",
